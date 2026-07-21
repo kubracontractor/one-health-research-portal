@@ -1,0 +1,421 @@
+{% extends 'base.html' %}
+
+{% block title %}Further Resources | One Health Research Portal{% endblock %}
+
+{% block content %}
+
+<div class="container py-5" style="max-width: 1100px;">
+
+    <div class="info-card p-5">
+
+        <h1 class="hero-title text-center mb-4"
+            style="color:#006250; font-size:42px;">
+            Further Resources
+        </h1>
+
+        <p class="lead text-center mb-5" style="font-size:18px; color:#666;">
+            Key organisations, policies, strategies and learning resources
+            to support understanding of the One Health approach.
+        </p>
+
+        <hr class="divider">
+
+        <h2 class="section-label">International Organisations</h2>
+
+        <div class="list-group">
+
+            <a href="https://www.who.int/health-topics/one-health"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>World Health Organization (WHO)</strong><br>
+                Global leadership on public health and One Health initiatives.
+            </a>
+
+            <a href="https://www.fao.org/one-health"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>Food and Agriculture Organization (FAO)</strong><br>
+                Resources relating to food security, agriculture and One Health.
+            </a>
+
+            <a href="https://www.woah.org/en/what-we-do/global-initiatives/one-health/"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>World Organisation for Animal Health (WOAH)</strong><br>
+                International organisation supporting animal health and welfare.
+            </a>
+
+            <a href="https://www.unep.org/explore-topics/health/what-we-do/one-health"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>United Nations Environment Programme (UNEP)</strong><br>
+                Environmental perspectives and resources relating to One Health.
+            </a>
+
+        </div>
+
+        <hr class="divider">
+
+        <h2 class="section-label">Policy and Strategy Documents</h2>
+
+        <div class="list-group">
+
+            <a href="https://www.who.int/publications/i/item/9789240059139"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>One Health Joint Plan of Action (2022–2026)</strong><br>
+                Joint strategy developed by WHO, FAO, WOAH and UNEP.
+            </a>
+
+            <a href="https://www.gov.uk/government/publications/uk-biological-security-strategy"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>UK Biological Security Strategy</strong><br>
+                UK Government strategy addressing biological threats.
+            </a>
+
+            <a href="https://www.gov.uk/government/publications/uk-5-year-action-plan-for-antimicrobial-resistance-2024-to-2029"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>UK 5-Year National Action Plan for Antimicrobial Resistance</strong><br>
+                National action plan promoting a One Health approach to AMR.
+            </a>
+
+        </div>
+
+        <hr class="divider">
+
+        <h2 class="section-label">
+    United Nations Sustainable Development Goals
+</h2>
+
+<p>
+    Several Sustainable Development Goals (SDGs) are closely aligned
+    with One Health principles, particularly those relating to health,
+    food systems, environmental sustainability and biodiversity.
+</p>
+
+<div class="row g-4 mt-4">
+
+    <!-- SDG 2 -->
+    <div class="col-lg-4 col-md-6">
+        <a href="https://sdgs.un.org/goals/goal2"
+           target="_blank"
+           class="text-decoration-none text-dark">
+
+            <div class="sdg-card" style="background:#FFF8EA;">
+
+                <div class="d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center">
+
+                        <img src="{{ url_for('static', filename='sdg2.png') }}"
+                             class="sdg-icon">
+
+                        <div>
+                            <div class="sdg-title" style="color:#DDA63A;">
+                                SDG 2
+                            </div>
+
+                            <p class="sdg-desc">
+                                Zero Hunger
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <i class="ti ti-arrow-right sdg-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+    </div>
+
+
+    <!-- SDG 3 -->
+
+    <div class="col-lg-4 col-md-6">
+        <a href="https://sdgs.un.org/goals/goal3"
+           target="_blank"
+           class="text-decoration-none text-dark">
+
+            <div class="sdg-card" style="background:#F2FAF2;">
+
+                <div class="d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center">
+
+                        <img src="{{ url_for('static', filename='sdg3.png') }}"
+                             class="sdg-icon">
+
+                        <div>
+                            <div class="sdg-title" style="color:#4CAF50;">
+                                SDG 3
+                            </div>
+
+                            <p class="sdg-desc">
+                                Good Health and Well-being
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <i class="ti ti-arrow-right sdg-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+    </div>
+
+
+    <!-- SDG 6 -->
+
+    <div class="col-lg-4 col-md-6">
+        <a href="https://sdgs.un.org/goals/goal6"
+           target="_blank"
+           class="text-decoration-none text-dark">
+
+           <div class="sdg-card" style="background:#F1FAFE;">
+
+                <div class="d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center">
+
+                        <img src="{{ url_for('static', filename='sdg6.png') }}"
+                             class="sdg-icon">
+
+                        <div>
+                            <div class="sdg-title" style="color:#2EA7E0;">
+                                SDG 6
+                            </div>
+
+                            <p class="sdg-desc">
+                                Clean Water and Sanitation
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <i class="ti ti-arrow-right sdg-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+    </div>
+
+
+    <!-- SDG 13 -->
+
+    <div class="col-lg-4 col-md-6">
+        <a href="https://sdgs.un.org/goals/goal13"
+           target="_blank"
+           class="text-decoration-none text-dark">
+
+            <div class="sdg-card" style="background:#F3F9F3;">
+
+                <div class="d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center">
+
+                        <img src="{{ url_for('static', filename='sdg13.png') }}"
+                             class="sdg-icon">
+
+                        <div>
+                            <div class="sdg-title" style="color:#4E9F3D;">
+                                SDG 13
+                            </div>
+
+                            <p class="sdg-desc">
+                                Climate Action
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <i class="ti ti-arrow-right sdg-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+    </div>
+
+
+    <!-- SDG 14 -->
+
+    <div class="col-lg-4 col-md-6">
+        <a href="https://sdgs.un.org/goals/goal14"
+           target="_blank"
+           class="text-decoration-none text-dark">
+
+            <div class="sdg-card" style="background:#F1F8FD;">
+
+                <div class="d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center">
+
+                        <img src="{{ url_for('static', filename='sdg14.png') }}"
+                             class="sdg-icon">
+
+                        <div>
+                            <div class="sdg-title" style="color:#0A97D9;">
+                                SDG 14
+                            </div>
+
+                            <p class="sdg-desc">
+                                Life Below Water
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <i class="ti ti-arrow-right sdg-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+    </div>
+
+
+    <!-- SDG 15 -->
+
+    <div class="col-lg-4 col-md-6">
+        <a href="https://sdgs.un.org/goals/goal15"
+           target="_blank"
+           class="text-decoration-none text-dark">
+
+           <div class="sdg-card" style="background:#F3FBF0;">
+
+                <div class="d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center">
+
+                        <img src="{{ url_for('static', filename='sdg15.png') }}"
+                             class="sdg-icon">
+
+                        <div>
+                            <div class="sdg-title" style="color:#56C02B;">
+                                SDG 15
+                            </div>
+
+                            <p class="sdg-desc">
+                                Life on Land
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <i class="ti ti-arrow-right sdg-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+    </div>
+
+</div>
+
+<div class="sdg-main-card">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-8">
+
+            <h3>Explore all 17 Sustainable Development Goals</h3>
+
+            <p>
+                Learn more about how the Sustainable Development Goals
+                contribute towards a healthier, fairer, and more sustainable world.
+            </p>
+
+        </div>
+
+        <div class="col-md-4 text-end">
+
+            <a href="https://sdgs.un.org/goals"
+               target="_blank"
+               class="btn btn-success btn-lg">
+
+                View all SDGs
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+        <hr class="divider">
+
+        <h2 class="section-label">Key Academic Resources</h2>
+
+        <div class="list-group">
+
+            <a href="https://www.sciencedirect.com/journal/one-health"
+            target="_blank"
+            class="list-group-item list-group-item-action">
+                <strong>One Health (Elsevier Journal)</strong><br>
+                Interdisciplinary journal focusing on human, animal and environmental health.
+            </a>
+
+            <a href="https://www.thelancet.com/journals/lanplh/home"
+                target="_blank"
+                class="list-group-item list-group-item-action">
+                    <strong>The Lancet Planetary Health</strong><br>
+                    Leading journal exploring the links between human health and environmental change.
+                </a>
+            
+            <a href="https://journals.plos.org/plosone/"
+            target="_blank"
+            class="list-group-item list-group-item-action">
+                <strong>PLOS ONE</strong><br>
+                Multidisciplinary open-access journal publishing extensive One Health research.
+            </a>
+
+            <a href="https://www.frontiersin.org/research-topics/38083/the-one-health-approach-in-the-context-of-public-health/magazine"
+            target="_blank"
+            class="list-group-item list-group-item-action">
+                <strong>Frontiers Research Topic: The One Health Approach in Public Health</strong><br>
+                Collection of articles exploring One Health approaches in public health contexts.
+            </a>
+
+        </div>
+
+        <hr class="divider">
+
+        <h2 class="section-label">Additional Resources</h2>
+
+        <div class="list-group">
+
+            <a href="https://www.onehealthcommission.org/"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>One Health Commission</strong><br>
+                Global organisation promoting One Health collaboration and education.
+            </a>
+
+            <a href="https://www.who.int/groups/one-health-high-level-expert-panel"
+               target="_blank"
+               class="list-group-item list-group-item-action">
+                <strong>One Health High-Level Expert Panel (OHHLEP)</strong><br>
+                International expert panel providing scientific guidance on One Health.
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

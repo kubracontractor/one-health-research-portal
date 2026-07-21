@@ -1,0 +1,212 @@
+{
+  "table_of_contents": [
+    {
+      "title": "A response to the UK all party parliamentary group (APPG) report on birth trauma",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          47.7265625,
+          57.55859375
+        ],
+        [
+          422.7877197265625,
+          57.55859375
+        ],
+        [
+          422.7877197265625,
+          69.44000244140625
+        ],
+        [
+          47.7265625,
+          69.44000244140625
+        ]
+      ]
+    },
+    {
+      "title": "Available online 3 August 2024",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          49.181640625,
+          313.283203125
+        ],
+        [
+          189.8979034423828,
+          311.638671875
+        ],
+        [
+          189.8979034423828,
+          324.3699951171875
+        ],
+        [
+          48.017578125,
+          324.3699951171875
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          49.47265625,
+          347.818359375
+        ],
+        [
+          106.62432861328125,
+          346.173828125
+        ],
+        [
+          106.62432861328125,
+          359.1700134277344
+        ],
+        [
+          48.30859375,
+          359.1700134277344
+        ]
+      ]
+    },
+    {
+      "title": "Antenatal care",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          49.181640625,
+          404.7900085449219
+        ],
+        [
+          116.2132797241211,
+          403.3212890625
+        ],
+        [
+          116.2132797241211,
+          415.83001708984375
+        ],
+        [
+          48.017578125,
+          415.83001708984375
+        ]
+      ]
+    },
+    {
+      "title": "Intrapartum Care",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          48.30859375,
+          753.9199981689453
+        ],
+        [
+          128.29727172851562,
+          753.9199981689453
+        ],
+        [
+          128.29727172851562,
+          764.9599990844727
+        ],
+        [
+          48.30859375,
+          764.9599990844727
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          48
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          54
+        ],
+        [
+          "Line",
+          26
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          61
+        ],
+        [
+          "Line",
+          27
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\2904"
+}

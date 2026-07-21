@@ -1,0 +1,174 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Polymer Degradation and Stability 93, 1024-1030, (2008).",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          73.68000030517578,
+          81.50750732421875
+        ],
+        [
+          418.98046875,
+          81.50750732421875
+        ],
+        [
+          418.98046875,
+          95.48748779296875
+        ],
+        [
+          73.626953125,
+          95.48748779296875
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.171875,
+          518.4384765625
+        ],
+        [
+          124.95989990234375,
+          518.4384765625
+        ],
+        [
+          124.95989990234375,
+          530.2880859375
+        ],
+        [
+          72.171875,
+          530.2880859375
+        ]
+      ]
+    },
+    {
+      "title": "1. Introduction",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          73.044921875,
+          82.98846435546875
+        ],
+        [
+          161.94720458984375,
+          82.6376953125
+        ],
+        [
+          161.94720458984375,
+          93.48846435546875
+        ],
+        [
+          73.044921875,
+          93.48846435546875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          70
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          21
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "Line",
+          10
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1754"
+}

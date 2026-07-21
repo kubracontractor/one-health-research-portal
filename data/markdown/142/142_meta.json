@@ -1,0 +1,278 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Commentary: Understanding the key components of effective \ndementia education and training for health and social care \nprofessionals",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          91.669921875,
+          75.2373046875
+        ],
+        [
+          506.6634826660156,
+          73.5927734375
+        ],
+        [
+          506.6634826660156,
+          130.3392333984375
+        ],
+        [
+          91.669921875,
+          130.3392333984375
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.0,
+          147.45587158203125
+        ],
+        [
+          110.63116455078125,
+          146.36328125
+        ],
+        [
+          110.63116455078125,
+          158.495849609375
+        ],
+        [
+          71.0078125,
+          158.495849609375
+        ]
+      ]
+    },
+    {
+      "title": "Key points",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          391.8095703125
+        ],
+        [
+          124.30680084228516,
+          390.1650390625
+        ],
+        [
+          124.30680084228516,
+          403.89727783203125
+        ],
+        [
+          71.298828125,
+          403.89727783203125
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.0000228881836,
+          590.38671875
+        ],
+        [
+          134.48281860351562,
+          590.38671875
+        ],
+        [
+          134.48281860351562,
+          603.6972808837891
+        ],
+        [
+          72.0000228881836,
+          603.6972808837891
+        ]
+      ]
+    },
+    {
+      "title": "Aims of the commentary",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.0078125,
+          295.6044921875
+        ],
+        [
+          197.95193481445312,
+          295.6044921875
+        ],
+        [
+          197.95193481445312,
+          308.01727294921875
+        ],
+        [
+          71.0078125,
+          308.01727294921875
+        ]
+      ]
+    },
+    {
+      "title": "Methods",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.208984375,
+          382.7646484375
+        ],
+        [
+          119.38800811767578,
+          382.7646484375
+        ],
+        [
+          119.38800811767578,
+          395.2572937011719
+        ],
+        [
+          73.044921875,
+          395.2572937011719
+        ]
+      ]
+    },
+    {
+      "title": "Findings",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.880859375,
+          691.525390625
+        ],
+        [
+          113.26799774169922,
+          691.525390625
+        ],
+        [
+          113.26799774169922,
+          703.7772979736328
+        ],
+        [
+          71.880859375,
+          703.7772979736328
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          145
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          229
+        ],
+        [
+          "Line",
+          97
+        ],
+        [
+          "TableCell",
+          24
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\142"
+}

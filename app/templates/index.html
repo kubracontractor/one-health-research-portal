@@ -1,0 +1,231 @@
+{% extends 'base.html' %}
+
+{% block title %}University of Lancashire - One Health Research Portal{% endblock %}
+
+{% block content %}
+
+<div class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container text-center hero-content">
+
+        <img src="{{ url_for('static', filename='logo3.png') }}"
+             alt="University of Lancashire logo"
+             style="height: 130px; width: auto; margin-bottom: 16px;">
+
+        <h1 class="hero-title">One Health Research Portal</h1>
+
+        <p class="hero-tagline">One Health, One Place</p>
+
+        <p class="hero-keywords">
+            Human • Animal • Plant • Environmental Health
+        </p>
+
+        <p class="hero-subtitle">
+            Explore University of Lancashire's research connecting human, animal, plant and environmental health
+        </p>
+
+        <form action="{{ url_for('search') }}" method="GET" class="search-form">
+            <div class="search-box">
+
+                <i class="ti ti-search search-icon"></i>
+
+                <input
+                    type="text"
+                    name="q"
+                    class="search-input"
+                    placeholder="Search by topic, keyword, author, school..."
+                    autocomplete="off">
+
+                <button type="submit" class="search-btn">
+                    Search
+                </button>
+
+            </div>
+        </form>
+
+        <div class="category-chips">
+            {% for cat, colour in categories.items() %}
+
+            <a href="{{ url_for('search') }}?category={{ cat }}"
+               class="category-chip"
+               style="background: {{ colour }}; color: white; border-color: {{ colour }};">
+
+                {{ cat }}
+
+            </a>
+
+            {% endfor %}
+        </div>
+
+    </div>
+</div>
+
+
+<!-- Statistics Section -->
+
+<div class="stats-row">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-4">
+
+                <i class="ti ti-file-text stat-icon"></i>
+
+                <div class="stat-number">
+                    {{ total }}
+                </div>
+
+                <div class="stat-label">
+                    Research papers
+                </div>
+
+            </div>
+
+
+            <div class="col-4">
+
+                <i class="ti ti-category stat-icon"></i>
+
+                <div class="stat-number">
+                    7
+                </div>
+
+                <div class="stat-label">
+                    One Health categories
+                </div>
+
+            </div>
+
+
+            <div class="col-4">
+
+                <i class="ti ti-world-search stat-icon"></i>
+
+                <div class="stat-number">
+                    45+
+                </div>
+
+                <div class="stat-label">
+                    Research topics covered
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Feature Cards -->
+
+<div class="info-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Search Research -->
+
+            <div class="col-md-4">
+
+                <a href="{{ url_for('search') }}"
+                   class="text-decoration-none text-dark">
+
+                    <div class="info-card">
+
+                        <div class="info-icon"
+                             style="background:#E1F5EE;color:#0F6E56">
+
+                            <i class="ti ti-search"></i>
+
+                        </div>
+
+                        <h3 class="info-title">
+                            Search Research
+                        </h3>
+
+                        <p class="info-text">
+                            Search thousands of University of Lancashire research papers by topic, keyword, author or school across all One Health themes.
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+
+            <!-- Collaborators -->
+
+            
+
+            <div class="col-md-4">
+
+                <a href="{{ url_for('collaboration') }}"
+                class="text-decoration-none text-dark">
+
+                    <div class="info-card">
+
+                        <div class="info-icon"
+                            style="background:#E6F1FB;color:#185FA5">
+
+                            <i class="ti ti-users"></i>
+
+                        </div>
+
+                        <h3 class="info-title">
+                            Find Collaborators
+                        </h3>
+
+                        <p class="info-text">
+                            Discover researchers across different schools working on connected One Health challenges and explore opportunities to collaborate.
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+            <!-- One Health Impact -->
+
+            <div class="col-md-4">
+
+                <a href="{{ url_for('about') }}"
+                   class="text-decoration-none text-dark">
+
+                    <div class="info-card">
+
+                        <div class="info-icon"
+                             style="background:#EEEDFE;color:#534AB7">
+
+                            <i class="ti ti-world"></i>
+
+                        </div>
+
+                        <h3 class="info-title">
+                            One Health Impact
+                        </h3>
+
+                        <p class="info-text">
+                            University of Lancashire's One Health research spans human, animal, plant and environmental health, demonstrating our commitment to global sustainability.
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

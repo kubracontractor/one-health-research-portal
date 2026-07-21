@@ -1,0 +1,232 @@
+{
+  "table_of_contents": [
+    {
+      "title": "1 Determining common contributory factors in food safety incidents \u2013 a review of global outbreaks",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          48.36000061035156,
+          74.00390625
+        ],
+        [
+          521.727783203125,
+          74.00390625
+        ],
+        [
+          521.727783203125,
+          85.27996826171875
+        ],
+        [
+          48.36000061035156,
+          85.27996826171875
+        ]
+      ]
+    },
+    {
+      "title": "4 Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          48.36000061035156,
+          134.73992919921875
+        ],
+        [
+          110.63086700439453,
+          133.20703125
+        ],
+        [
+          110.63086700439453,
+          145.77996826171875
+        ],
+        [
+          48.36000061035156,
+          145.77996826171875
+        ]
+      ]
+    },
+    {
+      "title": "35 Highlights",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.720001220703125,
+          591.9900054931641
+        ],
+        [
+          117.53087615966797,
+          591.9900054931641
+        ],
+        [
+          117.53087615966797,
+          603.0299987792969
+        ],
+        [
+          42.720001220703125,
+          603.0299987792969
+        ]
+      ]
+    },
+    {
+      "title": "44 Introduction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          42.720001220703125,
+          74.00390625
+        ],
+        [
+          129.79296875,
+          74.00390625
+        ],
+        [
+          129.79296875,
+          85.27996826171875
+        ],
+        [
+          42.720001220703125,
+          85.27996826171875
+        ]
+      ]
+    },
+    {
+      "title": "105 Approach",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          37.08000183105469,
+          616.69921875
+        ],
+        [
+          116.33854675292969,
+          616.69921875
+        ],
+        [
+          116.33854675292969,
+          629.1899871826172
+        ],
+        [
+          37.08000183105469,
+          629.1899871826172
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          239
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "ListItem",
+          32
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          220
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          223
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\16"
+}

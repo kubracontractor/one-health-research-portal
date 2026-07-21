@@ -1,0 +1,80 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Trace mineral status in Caucasian and South Asian postmenopausal women living in the UK",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          55.45340050377834,
+          99.71860245514635
+        ],
+        [
+          532.8022670025189,
+          98.474609375
+        ],
+        [
+          532.8022670025189,
+          131.20868744098206
+        ],
+        [
+          54.90966796875,
+          132.591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          55
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "Span",
+          27
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1846"
+}

@@ -1,0 +1,317 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Exercise Does Not Solve Obesity: The \"Calorie-Burning Theory\" Is Misleading\nAnd Incorrect",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          39.22119140625,
+          92.39501953125
+        ],
+        [
+          553.0817260742188,
+          90.75244140625
+        ],
+        [
+          553.0817260742188,
+          127.8980712890625
+        ],
+        [
+          38.05908203125,
+          127.8980712890625
+        ]
+      ]
+    },
+    {
+      "title": "Exercise Does Not Solve Obesity: The \"Calorie-Burning Theory\" \nIs Misleading And Incorrect.",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          75.30689239501953,
+          116.89752197265625
+        ],
+        [
+          524.20361328125,
+          115.939453125
+        ],
+        [
+          524.20361328125,
+          151.45751953125
+        ],
+        [
+          74.375,
+          152.119140625
+        ]
+      ]
+    },
+    {
+      "title": "Abhinav Vitthalrao Pathare",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          220.2197265625,
+          164.9560546875
+        ],
+        [
+          374.69708251953125,
+          163.630859375
+        ],
+        [
+          374.69708251953125,
+          178.8760986328125
+        ],
+        [
+          220.2197265625,
+          178.8760986328125
+        ]
+      ]
+    },
+    {
+      "title": "ABOUT AUTHOR:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          72.0,
+          237.2236328125
+        ],
+        [
+          157.29495239257812,
+          237.2236328125
+        ],
+        [
+          157.29495239257812,
+          248.206787109375
+        ],
+        [
+          72.0,
+          248.206787109375
+        ]
+      ]
+    },
+    {
+      "title": "KEY WORDS: physical activity, exercise, \nobesity, overweight, fat loss, carbohydrates.",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          313.76953125,
+          309.16680908203125
+        ],
+        [
+          525.904052734375,
+          307.9384765625
+        ],
+        [
+          525.904052734375,
+          330.7667541503906
+        ],
+        [
+          313.76953125,
+          331.7841796875
+        ]
+      ]
+    },
+    {
+      "title": "ARTICLE:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          314.3505859375,
+          388.5205078125
+        ],
+        [
+          363.72869873046875,
+          388.5205078125
+        ],
+        [
+          363.72869873046875,
+          399.64678955078125
+        ],
+        [
+          314.3505859375,
+          399.64678955078125
+        ]
+      ]
+    },
+    {
+      "title": "THE QUALITY OF CALORIES TRIGGERS \nOBESITY, NOT THE QUANTITY:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          70.01708984375,
+          725.23828125
+        ],
+        [
+          282.5147399902344,
+          725.23828125
+        ],
+        [
+          282.5147399902344,
+          747.1667785644531
+        ],
+        [
+          70.01708984375,
+          747.1667785644531
+        ]
+      ]
+    },
+    {
+      "title": "FOOD INDUSTRY MIMICKING BIG \nTOBACCO:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          314.931640625,
+          575.1748046875
+        ],
+        [
+          525.884765625,
+          575.1748046875
+        ],
+        [
+          525.884765625,
+          597.6467895507812
+        ],
+        [
+          314.931640625,
+          597.6467895507812
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          40
+        ],
+        [
+          "Line",
+          15
+        ],
+        [
+          "TableCell",
+          13
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Form",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          220
+        ],
+        [
+          "Line",
+          95
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          234
+        ],
+        [
+          "Line",
+          109
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1804"
+}

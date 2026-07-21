@@ -1,0 +1,170 @@
+{
+  "table_of_contents": [
+    {
+      "title": "End pharmacists' monopoly on selling certain drugs",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          54.2400016784668,
+          188.298828125
+        ],
+        [
+          289.2342529296875,
+          188.298828125
+        ],
+        [
+          289.2342529296875,
+          199.0123291015625
+        ],
+        [
+          54.2400016784668,
+          199.0123291015625
+        ]
+      ]
+    },
+    {
+      "title": "Helping patients care for themselves",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.255859375,
+          158.2861328125
+        ],
+        [
+          194.26055908203125,
+          158.2861328125
+        ],
+        [
+          194.26055908203125,
+          168.369140625
+        ],
+        [
+          53.255859375,
+          168.369140625
+        ]
+      ]
+    },
+    {
+      "title": "Time for a two tier system",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.255859375,
+          609.7099609375
+        ],
+        [
+          155.51522827148438,
+          609.7099609375
+        ],
+        [
+          155.51522827148438,
+          620.0075531005859
+        ],
+        [
+          52.091796875,
+          620.0075531005859
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          170
+        ],
+        [
+          "Line",
+          34
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          205
+        ],
+        [
+          "Line",
+          34
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          143
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3255"
+}

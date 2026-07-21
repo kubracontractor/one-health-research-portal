@@ -1,0 +1,255 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Nutrition & Food Science",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          21.600000381469727,
+          101.138671875
+        ],
+        [
+          188.6339874267578,
+          99.494140625
+        ],
+        [
+          188.6339874267578,
+          115.77032470703125
+        ],
+        [
+          21.20849609375,
+          115.77032470703125
+        ]
+      ]
+    },
+    {
+      "title": "Article information:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          21.600000381469727,
+          147.254638671875
+        ],
+        [
+          132.16799926757812,
+          145.9521484375
+        ],
+        [
+          132.16799926757812,
+          159.254638671875
+        ],
+        [
+          21.600000381469727,
+          159.254638671875
+        ]
+      ]
+    },
+    {
+      "title": "For Authors",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          21.600000381469727,
+          317.39453125
+        ],
+        [
+          90.64453125,
+          317.39453125
+        ],
+        [
+          90.1919937133789,
+          331.2545471191406
+        ],
+        [
+          21.600000381469727,
+          331.2545471191406
+        ]
+      ]
+    },
+    {
+      "title": "About Emerald www.emeraldinsight.com",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          21.4990234375,
+          373.2545471191406
+        ],
+        [
+          254.2920379638672,
+          371.6640625
+        ],
+        [
+          254.2920379638672,
+          385.2545471191406
+        ],
+        [
+          20.3369140625,
+          385.2545471191406
+        ]
+      ]
+    },
+    {
+      "title": "1 Development of gelatine-based bio-film from chicken feet incorporated with \n2 sugarcane bagasse",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          66.00005340576172,
+          123.33984375
+        ],
+        [
+          503.04595947265625,
+          123.33984375
+        ],
+        [
+          503.04595947265625,
+          156.686279296875
+        ],
+        [
+          66.00005340576172,
+          156.686279296875
+        ]
+      ]
+    },
+    {
+      "title": "4 Introduction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          66.00005340576172,
+          185.4208984375
+        ],
+        [
+          158.39639282226562,
+          183.7763671875
+        ],
+        [
+          158.39639282226562,
+          198.0863037109375
+        ],
+        [
+          66.00005340576172,
+          198.0863037109375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          53
+        ],
+        [
+          "Line",
+          27
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          115
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          139
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\296"
+}

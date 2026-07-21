@@ -1,0 +1,235 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Photoactive Plants - Botany Bad Boys or Horticultural Heroes?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          120.48046875,
+          73.181640625
+        ],
+        [
+          480.7519836425781,
+          73.181640625
+        ],
+        [
+          480.7519836425781,
+          85.56005859375
+        ],
+        [
+          120.48046875,
+          85.56005859375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          62.568359375,
+          73.56005859375
+        ],
+        [
+          132.98399353027344,
+          71.9482421875
+        ],
+        [
+          132.98399353027344,
+          85.56005859375
+        ],
+        [
+          62.568359375,
+          85.56005859375
+        ]
+      ]
+    },
+    {
+      "title": "The Rutaceae or Umbelliferae Families",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          62.27734375,
+          421.4111328125
+        ],
+        [
+          246.39605712890625,
+          421.4111328125
+        ],
+        [
+          246.39605712890625,
+          431.78717041015625
+        ],
+        [
+          62.27734375,
+          431.78717041015625
+        ]
+      ]
+    },
+    {
+      "title": "Photosensitisation",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          62.27734375,
+          73.56005859375
+        ],
+        [
+          170.31600952148438,
+          71.9482421875
+        ],
+        [
+          170.31600952148438,
+          85.56005859375
+        ],
+        [
+          62.27734375,
+          85.56005859375
+        ]
+      ]
+    },
+    {
+      "title": "Antimicrobial Resistance vs Mother Nature's Photoactive Toolbox",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          62.859375,
+          373.30859375
+        ],
+        [
+          439.0079345703125,
+          371.6640625
+        ],
+        [
+          439.0079345703125,
+          385.7001037597656
+        ],
+        [
+          61.6953125,
+          385.7001037597656
+        ]
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          63.0,
+          687.0029296875
+        ],
+        [
+          128.33999633789062,
+          687.0029296875
+        ],
+        [
+          128.33999633789062,
+          699.6400756835938
+        ],
+        [
+          63.0,
+          699.6400756835938
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          56
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          189
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          111
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\195"
+}

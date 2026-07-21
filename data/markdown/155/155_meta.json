@@ -1,0 +1,247 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          74.00390625
+        ],
+        [
+          110.63086700439453,
+          72.359375
+        ],
+        [
+          110.63086700439453,
+          85.27996826171875
+        ],
+        [
+          71.298828125,
+          85.27996826171875
+        ]
+      ]
+    },
+    {
+      "title": "Background",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          263.947265625
+        ],
+        [
+          126.27456665039062,
+          262.302734375
+        ],
+        [
+          126.27456665039062,
+          275.1400146484375
+        ],
+        [
+          71.298828125,
+          275.1400146484375
+        ]
+      ]
+    },
+    {
+      "title": "Conceptualising Compassion Fatigue",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.0078125,
+          169.17999267578125
+        ],
+        [
+          238.4188995361328,
+          168.564453125
+        ],
+        [
+          238.4188995361328,
+          180.22003173828125
+        ],
+        [
+          71.0078125,
+          180.22003173828125
+        ]
+      ]
+    },
+    {
+      "title": "The impact of Compassion Fatigue",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.880859375,
+          540.6396484375
+        ],
+        [
+          228.72271728515625,
+          540.6396484375
+        ],
+        [
+          228.72271728515625,
+          552.0299987792969
+        ],
+        [
+          70.716796875,
+          552.0299987792969
+        ]
+      ]
+    },
+    {
+      "title": "Factors that increase the risk",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          72.02399444580078,
+          212.6199951171875
+        ],
+        [
+          206.0816192626953,
+          212.14453125
+        ],
+        [
+          206.0816192626953,
+          223.6600341796875
+        ],
+        [
+          71.0078125,
+          223.6600341796875
+        ]
+      ]
+    },
+    {
+      "title": "Implications for practice: Prevention and management",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          72.02399444580078,
+          650.4600067138672
+        ],
+        [
+          321.4519958496094,
+          650.4600067138672
+        ],
+        [
+          321.4519958496094,
+          661.5
+        ],
+        [
+          71.0078125,
+          661.5
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          260
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          252
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          294
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\155"
+}

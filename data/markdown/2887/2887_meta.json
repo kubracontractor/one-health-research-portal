@@ -1,0 +1,252 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Designing a Deliberative System for Cumbria",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.76000213623047,
+          141.4296875
+        ],
+        [
+          543.6199340820312,
+          141.4296875
+        ],
+        [
+          543.6199340820312,
+          167.496337890625
+        ],
+        [
+          53.76000213623047,
+          167.496337890625
+        ]
+      ]
+    },
+    {
+      "title": "Discussion Paper",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.45703125,
+          226.9453125
+        ],
+        [
+          210.70970153808594,
+          225.30078125
+        ],
+        [
+          210.70970153808594,
+          247.0831298828125
+        ],
+        [
+          53.45703125,
+          247.0831298828125
+        ]
+      ]
+    },
+    {
+      "title": "Executive Summary",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.76000213623047,
+          85.9267578125
+        ],
+        [
+          179.7471160888672,
+          84.2822265625
+        ],
+        [
+          179.7471160888672,
+          100.57440185546875
+        ],
+        [
+          52.8759765625,
+          100.57440185546875
+        ]
+      ]
+    },
+    {
+      "title": "1. Purpose of this paper",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.76002502441406,
+          82.2265625
+        ],
+        [
+          207.9937286376953,
+          80.58203125
+        ],
+        [
+          207.9937286376953,
+          95.0386962890625
+        ],
+        [
+          70.59814453125,
+          95.3828125
+        ]
+      ]
+    },
+    {
+      "title": "2. Why this matters now",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.76002502441406,
+          297.66015625
+        ],
+        [
+          208.4131622314453,
+          296.015625
+        ],
+        [
+          208.4131622314453,
+          311.27874755859375
+        ],
+        [
+          70.888671875,
+          311.27874755859375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          20
+        ],
+        [
+          "Line",
+          8
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          115
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\2887"
+}

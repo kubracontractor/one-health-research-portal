@@ -1,0 +1,151 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Corresponding author:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          52.8759765625,
+          284.43017578125
+        ],
+        [
+          143.88441467285156,
+          282.78369140625
+        ],
+        [
+          143.88441467285156,
+          293.600830078125
+        ],
+        [
+          52.8759765625,
+          293.600830078125
+        ]
+      ]
+    },
+    {
+      "title": "Occupational lung disease; the need for a global surveillance system",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          56.3623046875,
+          159.29736328125
+        ],
+        [
+          320.1409606933594,
+          157.65087890625
+        ],
+        [
+          320.1409606933594,
+          168.82080078125
+        ],
+        [
+          55.2001953125,
+          168.82080078125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          61
+        ],
+        [
+          "TableCell",
+          36
+        ],
+        [
+          "Line",
+          15
+        ],
+        [
+          "Form",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          29
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          92
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1203"
+}

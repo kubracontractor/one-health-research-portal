@@ -1,0 +1,438 @@
+
+University of Lancashire One Health Research Portal
+
+Developer:
+Kubra Siraj Contractor
+
+Graduate Internship Project
+
+University of Lancashire
+
+Project Overview:
+
+This project is a searchable One Health research portal developed during the University of Lancashire Graduate Internship.
+
+The aim of the system is to bring together One Health research conducted across the University into a single searchable platform. Rather than searching individual schools or departments, researchers can discover publications covering Human Health, Animal Health, Plant Health, Environment and related One Health themes from one interface.
+
+The platform also introduces a collaboration hub where researchers can register their interests and discover potential collaborators working within similar One Health categories.
+
+Overall Workflow
+
+The project follows the pipeline below:
+
+Lancashire Online Knowledge (LOK)
+
+↓
+
+Metadata Harvesting
+
+↓
+
+JSON Export
+
+↓
+
+Excel Dataset
+
+↓
+
+Download PDFs
+
+↓
+
+Reduce PDF size
+
+↓
+
+Convert PDFs to Markdown
+
+↓
+
+Missing Abstract Recovery
+
+↓
+
+SQLite Database
+
+↓
+
+Machine Learning Indexes
+
+↓
+
+Flask Web Application
+Stage 1 – Metadata Harvesting
+
+Research metadata was harvested from the Lancashire Online Knowledge (LOK) repository using the OAI-PMH metadata API.
+
+Metadata collected includes:
+
+Title
+Authors
+Author email addresses
+Publication year
+Journal
+DOI
+CLOK URL
+Keywords
+Subjects
+Abstract (when available)
+
+Several harvesting scripts were developed to retrieve metadata, handle pagination and remove duplicate records.
+
+The harvested metadata was initially exported into JSON format for validation before being consolidated into Excel.
+
+Stage 2 – Dataset Preparation
+
+The final research dataset is stored in
+
+data/one_health_papers.xlsx
+
+This spreadsheet became the master dataset used throughout the project.
+
+Additional supporting datasets include:
+
+papers_missing_abstract.xlsx
+
+Contains publications that did not contain an abstract within LOK.
+
+papers_without_pdfs.xlsx
+
+Contains publications where a downloadable PDF was unavailable.
+
+Stage 3 – PDF Processing
+
+Where PDFs were available they were automatically downloaded.
+
+Large PDFs were reduced to approximately the first three pages.
+
+Reason:
+
+The first few pages generally contain
+
+Title
+Authors
+Abstract
+Introduction
+Keywords
+
+Reducing the PDFs significantly reduced storage requirements while retaining the most useful searchable information.
+
+Stage 4 – Markdown Conversion
+
+Reduced PDFs were converted into Markdown.
+
+Purpose:
+
+Markdown provides clean plain-text documents that are easier to process than PDFs.
+
+The markdown files were primarily generated for papers missing abstracts.
+
+These markdown files enabled additional text to be extracted and improved search quality.
+
+Database
+
+Database Engine
+
+SQLite
+
+Database file
+
+app/one_health.db
+
+The system currently contains three tables.
+
+Papers Table
+
+Stores the searchable research papers.
+
+Fields:
+
+id
+
+title
+
+authors
+
+author_emails
+
+abstract
+
+keywords
+
+subjects
+
+year
+
+doi
+
+publication
+
+clok_url
+
+pdf_url
+
+search_keyword
+
+one_health_category
+
+school
+
+orcid_links
+
+This table contains approximately 7,286 One Health publications.
+
+Activities Table
+
+Designed for future expansion.
+
+Purpose:
+
+Store One Health activities including
+
+workshops
+conferences
+seminars
+outreach activities
+
+Fields
+
+id
+
+name
+
+description
+
+lead_researcher
+
+school
+
+email
+
+one_health_category
+
+activity_type
+
+start_date
+
+end_date
+
+links
+
+image_path
+
+caption
+
+At present this table contains demonstration data only.
+
+Collaboration Interest Table
+
+Introduced during the internship.
+
+Purpose:
+
+Allow researchers to register collaboration interests.
+
+Fields
+
+id
+
+name
+
+email
+
+category
+
+Researchers can register interest in multiple One Health categories.
+
+These registrations are displayed through the Collaboration Hub.
+
+Machine Learning Search
+
+The search system combines two Natural Language Processing approaches.
+
+TF-IDF
+
+Purpose:
+
+Fast candidate retrieval.
+
+TF-IDF converts every paper into numerical vectors based on important words.
+
+When a search is entered,
+
+for example
+
+antimicrobial resistance
+
+TF-IDF quickly retrieves approximately the most relevant 200 candidate papers.
+
+Advantages
+
+Extremely fast
+Excellent for keyword matching
+Scales well to thousands of papers
+SBERT (Sentence-BERT)
+
+Purpose:
+
+Semantic ranking.
+
+Instead of matching words, SBERT understands sentence meaning.
+
+For example
+
+Searching
+
+animals spreading disease to humans
+
+can successfully retrieve papers discussing
+
+zoonotic diseases
+Lyme disease
+antimicrobial resistance
+
+even if those exact words do not appear in the publication title.
+
+SBERT improves semantic search accuracy compared with keyword-only searching.
+
+Hybrid Search Pipeline
+
+The final search process is
+
+User Search
+
+↓
+
+Metadata Matching
+
+↓
+
+TF-IDF Candidate Retrieval
+
+↓
+
+SBERT Semantic Re-ranking
+
+↓
+
+Display Ranked Results
+
+This hybrid approach combines the speed of TF-IDF with the semantic understanding of SBERT.
+
+Search Features
+
+The portal currently supports
+
+✓ Keyword search
+
+✓ Author search
+
+✓ Publication search
+
+✓ Category filtering
+
+✓ Year filtering
+
+✓ Semantic search
+
+✓ Pagination
+
+✓ Paper detail pages
+
+Collaboration Hub
+
+Researchers can
+
+Register their name
+University email
+Select multiple One Health categories
+
+The system stores these interests and groups researchers by category to encourage future interdisciplinary collaboration.
+
+Web Application
+
+Framework
+
+Flask
+
+Database
+
+SQLite
+
+Frontend
+
+HTML
+
+CSS
+
+Bootstrap
+
+JavaScript
+
+Backend
+
+Python
+
+Machine Learning Models
+
+The following trained models are stored inside
+
+models/
+tfidf_vectorizer.pkl
+
+tfidf_matrix.pkl
+
+paper_ids.pkl
+
+sbert_embeddings.pkl
+
+sbert_paper_ids.pkl
+
+These models are generated once and loaded automatically when the Flask application starts.
+
+Project Folder Structure
+OneHealth/
+
+app/
+    app.py
+    database.py
+    one_health.db
+    templates/
+    static/
+
+data/
+    one_health_papers.xlsx
+    papers_missing_abstract.xlsx
+    papers_without_pdfs.xlsx
+    markdown/
+    reduced_pdfs_missing_abstract/
+
+models/
+    tfidf_vectorizer.pkl
+    tfidf_matrix.pkl
+    sbert_embeddings.pkl
+    paper_ids.pkl
+    sbert_paper_ids.pkl
+
+scripts/
+    (data harvesting and preprocessing scripts)
+
+requirements.txt
+
+PROJECT_DOCUMENTATION.txt
+Future Enhancements
+
+Potential future developments include:
+
+Migration from SQLite to MySQL or PostgreSQL.
+Deployment to a university-hosted server.
+Integration with Lancashire Online Knowledge (LOK).
+Automated metadata synchronisation.
+User authentication.
+Researcher profiles.
+Email notifications for collaboration opportunities.
+Advanced analytics dashboard.
+Activity management.
+Administrator interface.
+

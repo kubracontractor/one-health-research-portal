@@ -1,0 +1,301 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Non-invasive respiratory support (NIRS) in the management of COVID-",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          86.337890625
+        ],
+        [
+          523.2637939453125,
+          86.337890625
+        ],
+        [
+          523.2637939453125,
+          103.33001708984375
+        ],
+        [
+          72.02399444580078,
+          103.33001708984375
+        ]
+      ]
+    },
+    {
+      "title": "19: A synthesis of systematic reviews",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          178.9399871826172,
+          125.806640625
+        ],
+        [
+          420.07696533203125,
+          125.806640625
+        ],
+        [
+          420.07696533203125,
+          142.45001220703125
+        ],
+        [
+          178.9399871826172,
+          142.45001220703125
+        ]
+      ]
+    },
+    {
+      "title": "Dr Thomas Bongers, resp",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          186.654296875
+        ],
+        [
+          194.05201721191406,
+          185.009765625
+        ],
+        [
+          194.05201721191406,
+          198.94000244140625
+        ],
+        [
+          71.58984375,
+          198.94000244140625
+        ]
+      ]
+    },
+    {
+      "title": "Commentary on:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          214.03955078125
+        ],
+        [
+          177.8153839111328,
+          213.3779296875
+        ],
+        [
+          177.8153839111328,
+          228.07952880859375
+        ],
+        [
+          71.58984375,
+          228.07952880859375
+        ]
+      ]
+    },
+    {
+      "title": "Key Points",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          501.6387939453125
+        ],
+        [
+          132.24911499023438,
+          501.1708984375
+        ],
+        [
+          132.24911499023438,
+          514.5987854003906
+        ],
+        [
+          72.02399444580078,
+          514.5987854003906
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          72.02399444580078,
+          162.93414306640625
+        ],
+        [
+          158.9740753173828,
+          161.5751953125
+        ],
+        [
+          158.9740753173828,
+          178.89410400390625
+        ],
+        [
+          71.298828125,
+          178.89410400390625
+        ]
+      ]
+    },
+    {
+      "title": "Aim of commentary",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.880859375,
+          157.66876220703125
+        ],
+        [
+          183.22079467773438,
+          156.6416015625
+        ],
+        [
+          183.22079467773438,
+          170.6287841796875
+        ],
+        [
+          71.880859375,
+          170.6287841796875
+        ]
+      ]
+    },
+    {
+      "title": "Methods and Quality of the Reviews",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.58984375,
+          279.6187744140625
+        ],
+        [
+          272.9558410644531,
+          278.3369140625
+        ],
+        [
+          272.9558410644531,
+          292.57879638671875
+        ],
+        [
+          71.58984375,
+          292.57879638671875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          81
+        ],
+        [
+          "Line",
+          26
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          144
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          162
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "TableCell",
+          21
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\17"
+}

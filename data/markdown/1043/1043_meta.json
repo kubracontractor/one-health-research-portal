@@ -1,0 +1,280 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Thermal Stability of 0.9% Sodium Chloride IV Fluid\nExposed to Short- and Long-Term Extreme Conditions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          834.75,
+          69.609375
+        ],
+        [
+          2556.0,
+          61.875
+        ],
+        [
+          2556.0,
+          216.5625
+        ],
+        [
+          834.75,
+          224.296875
+        ]
+      ]
+    },
+    {
+      "title": "Background",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          97.5,
+          467.9296875
+        ],
+        [
+          320.748046875,
+          467.9296875
+        ],
+        [
+          319.5,
+          506.6015625
+        ],
+        [
+          97.5,
+          506.6015625
+        ]
+      ]
+    },
+    {
+      "title": "Objectives",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          87.0,
+          1310.9765625
+        ],
+        [
+          280.5,
+          1310.9765625
+        ],
+        [
+          280.5,
+          1353.0
+        ],
+        [
+          87.0,
+          1353.0
+        ]
+      ]
+    },
+    {
+      "title": "Methods",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          91.5,
+          1749.90234375
+        ],
+        [
+          246.75,
+          1749.90234375
+        ],
+        [
+          246.75,
+          1794.75
+        ],
+        [
+          89.859375,
+          1794.75
+        ]
+      ]
+    },
+    {
+      "title": "Limitation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          91.107421875,
+          2592.94921875
+        ],
+        [
+          274.5,
+          2592.94921875
+        ],
+        [
+          274.5,
+          2645.25
+        ],
+        [
+          86.115234375,
+          2645.25
+        ]
+      ]
+    },
+    {
+      "title": "Recommendations",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          88.611328125,
+          3022.20703125
+        ],
+        [
+          421.5,
+          3014.47265625
+        ],
+        [
+          421.5,
+          3066.0
+        ],
+        [
+          88.611328125,
+          3066.0
+        ]
+      ]
+    },
+    {
+      "title": "Results",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          932.25,
+          464.0625
+        ],
+        [
+          1077.064453125,
+          464.0625
+        ],
+        [
+          1072.072265625,
+          501.0
+        ],
+        [
+          932.25,
+          501.0
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          83.619140625,
+          3741.50390625
+        ],
+        [
+          287.25,
+          3733.76953125
+        ],
+        [
+          287.25,
+          3782.25
+        ],
+        [
+          83.619140625,
+          3784.04296875
+        ]
+      ]
+    },
+    {
+      "title": "Acknowledgment",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          1656.158203125,
+          3751.171875
+        ],
+        [
+          1983.0,
+          3743.4375
+        ],
+        [
+          1983.0,
+          3789.84375
+        ],
+        [
+          1651.166015625,
+          3797.578125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          265
+        ],
+        [
+          "Line",
+          141
+        ],
+        [
+          "Span",
+          119
+        ],
+        [
+          "Text",
+          24
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "SectionHeader",
+          9
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "Picture",
+          5
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1043"
+}

@@ -1,0 +1,328 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Development of a qPCR assay for Fasciola spp. \nidentification and a deep amplicon sequencing \nmethod for differentiation of fluke species in UK \nlivestock",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          198.0,
+          131.98223876953125
+        ],
+        [
+          567.8399658203125,
+          131.09765625
+        ],
+        [
+          567.8399658203125,
+          201.23223876953125
+        ],
+        [
+          196.927734375,
+          201.23223876953125
+        ]
+      ]
+    },
+    {
+      "title": "OPEN ACCESS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          34.6640625,
+          384.3984375
+        ],
+        [
+          104.71319580078125,
+          382.8515625
+        ],
+        [
+          104.71319580078125,
+          398.53460693359375
+        ],
+        [
+          33.46875,
+          398.53460693359375
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          197.525390625,
+          431.96484375
+        ],
+        [
+          258.6761169433594,
+          430.41796875
+        ],
+        [
+          258.6761169433594,
+          446.1167297363281
+        ],
+        [
+          197.525390625,
+          446.1167297363281
+        ]
+      ]
+    },
+    {
+      "title": "Background",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          196.927734375,
+          465.9598083496094
+        ],
+        [
+          265.0910949707031,
+          465.9598083496094
+        ],
+        [
+          265.0910949707031,
+          477.4598083496094
+        ],
+        [
+          196.927734375,
+          477.59765625
+        ]
+      ]
+    },
+    {
+      "title": "Methodology",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          198.00010681152344,
+          586.4598236083984
+        ],
+        [
+          269.5531311035156,
+          586.265625
+        ],
+        [
+          269.5531311035156,
+          597.9598236083984
+        ],
+        [
+          198.00010681152344,
+          597.9598236083984
+        ]
+      ]
+    },
+    {
+      "title": "Results",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          196.03125,
+          152.19134521484375
+        ],
+        [
+          239.53799438476562,
+          150.8203125
+        ],
+        [
+          239.53799438476562,
+          163.69134521484375
+        ],
+        [
+          196.03125,
+          163.69134521484375
+        ]
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          196.330078125,
+          317.109375
+        ],
+        [
+          260.61749267578125,
+          317.109375
+        ],
+        [
+          260.61749267578125,
+          329.1914367675781
+        ],
+        [
+          196.330078125,
+          329.1914367675781
+        ]
+      ]
+    },
+    {
+      "title": "Author summary",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          206.490234375,
+          429.2578125
+        ],
+        [
+          296.02001953125,
+          429.2578125
+        ],
+        [
+          296.02001953125,
+          442.032958984375
+        ],
+        [
+          205.294921875,
+          442.032958984375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          35.859375,
+          95.51953125
+        ],
+        [
+          100.16300201416016,
+          95.51953125
+        ],
+        [
+          100.16300201416016,
+          107.32598876953125
+        ],
+        [
+          34.6640625,
+          107.32598876953125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          243
+        ],
+        [
+          "Line",
+          74
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          157
+        ],
+        [
+          "Line",
+          56
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          125
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\13"
+}

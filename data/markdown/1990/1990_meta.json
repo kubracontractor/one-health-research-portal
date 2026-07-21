@@ -1,0 +1,348 @@
+{
+  "table_of_contents": [
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          22.11328125,
+          38.28515625
+        ],
+        [
+          274.32421875,
+          38.28515625
+        ],
+        [
+          273.12890625,
+          59.16796875
+        ],
+        [
+          20.91796875,
+          59.16796875
+        ]
+      ]
+    },
+    {
+      "title": "NI FEATURE: THE EDITORIAL DEBATE I-- PROS AND CONS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          26.296875,
+          116.7569580078125
+        ],
+        [
+          326.8450012207031,
+          115.2421875
+        ],
+        [
+          326.8450012207031,
+          127.2569580078125
+        ],
+        [
+          25.1015625,
+          127.2569580078125
+        ]
+      ]
+    },
+    {
+      "title": "The infamous story of incident stroke and inflamed gall bladder!",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          19.125,
+          154.6875
+        ],
+        [
+          399.4179382324219,
+          153.140625
+        ],
+        [
+          399.4179382324219,
+          168.21429443359375
+        ],
+        [
+          19.125,
+          168.21429443359375
+        ]
+      ]
+    },
+    {
+      "title": "M V Padma Srivastava1, VY Vishnu2,",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          20.021484375,
+          179.4375
+        ],
+        [
+          165.56590270996094,
+          177.890625
+        ],
+        [
+          165.56590270996094,
+          189.66619873046875
+        ],
+        [
+          18.826171875,
+          189.66619873046875
+        ]
+      ]
+    },
+    {
+      "title": "Correspondence Address:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          20.3203125,
+          233.96484375
+        ],
+        [
+          123.65824890136719,
+          232.41796875
+        ],
+        [
+          123.65824890136719,
+          243.669189453125
+        ],
+        [
+          20.3203125,
+          243.669189453125
+        ]
+      ]
+    },
+    {
+      "title": "How to cite this article:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          23.5,
+          319.4296875
+        ],
+        [
+          122.02298736572266,
+          317.8828125
+        ],
+        [
+          122.02298736572266,
+          330.1131286621094
+        ],
+        [
+          23.5,
+          330.1131286621094
+        ]
+      ]
+    },
+    {
+      "title": "How to cite this URL:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          23.30859375,
+          368.15625
+        ],
+        [
+          114.15234375,
+          366.609375
+        ],
+        [
+          114.00399780273438,
+          378.1191101074219
+        ],
+        [
+          22.11328125,
+          378.1191101074219
+        ]
+      ]
+    },
+    {
+      "title": "Full Text",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          20.021484375,
+          433.71429443359375
+        ],
+        [
+          72.25899505615234,
+          432.73828125
+        ],
+        [
+          72.25899505615234,
+          447.21429443359375
+        ],
+        [
+          20.021484375,
+          447.21429443359375
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          20.021484375,
+          656.6484375
+        ],
+        [
+          89.52549743652344,
+          656.6484375
+        ],
+        [
+          89.52549743652344,
+          670.7142868041992
+        ],
+        [
+          20.021484375,
+          670.7142868041992
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          94
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "SectionHeader",
+          8
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          97
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          60
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1990"
+}

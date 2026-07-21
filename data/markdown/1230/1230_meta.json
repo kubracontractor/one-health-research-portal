@@ -1,0 +1,139 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Ethics Dumping Symposium",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.880859375,
+          74.4150390625
+        ],
+        [
+          232.72805786132812,
+          74.4150390625
+        ],
+        [
+          232.72805786132812,
+          88.89501953125
+        ],
+        [
+          71.880859375,
+          88.89501953125
+        ]
+      ]
+    },
+    {
+      "title": "Editorial: Looking for Justice from the Health Industry",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          176.9949951171875
+        ],
+        [
+          385.7951354980469,
+          176.3759765625
+        ],
+        [
+          385.7951354980469,
+          190.9749755859375
+        ],
+        [
+          71.58984375,
+          190.9749755859375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          76
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          104
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          6
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "Footnote",
+          7
+        ],
+        [
+          "Text",
+          5
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1230"
+}

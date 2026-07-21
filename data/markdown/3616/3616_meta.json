@@ -1,0 +1,266 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Journal of Prescribing Practice \u2013 Calculation Skills\nDecember 2021",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          127.173828125,
+          73.181640625
+        ],
+        [
+          467.0123291015625,
+          73.181640625
+        ],
+        [
+          467.0123291015625,
+          113.144287109375
+        ],
+        [
+          127.173828125,
+          113.144287109375
+        ]
+      ]
+    },
+    {
+      "title": "Ruth Broadhead Senior Lecturer, UCLAN",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          161.05999755859375,
+          123.33984375
+        ],
+        [
+          434.77734375,
+          123.33984375
+        ],
+        [
+          434.1923522949219,
+          138.58428955078125
+        ],
+        [
+          160.05859375,
+          138.58428955078125
+        ]
+      ]
+    },
+    {
+      "title": "Avoidance of drug errors between hospital and home",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          155.693359375,
+          171.4400634765625
+        ],
+        [
+          438.3319091796875,
+          170.208984375
+        ],
+        [
+          438.3319091796875,
+          183.4400634765625
+        ],
+        [
+          155.693359375,
+          183.4400634765625
+        ]
+      ]
+    },
+    {
+      "title": "Question 1",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.298828125,
+          73.6201171875
+        ],
+        [
+          134.12399291992188,
+          72.359375
+        ],
+        [
+          134.12399291992188,
+          85.6201171875
+        ],
+        [
+          71.298828125,
+          85.6201171875
+        ]
+      ]
+    },
+    {
+      "title": "Question 2",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.0078125,
+          482.17010498046875
+        ],
+        [
+          134.12399291992188,
+          481.025390625
+        ],
+        [
+          134.12399291992188,
+          494.17010498046875
+        ],
+        [
+          71.0078125,
+          494.17010498046875
+        ]
+      ]
+    },
+    {
+      "title": "Question 3",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.298828125,
+          129.080078125
+        ],
+        [
+          134.12399291992188,
+          127.451171875
+        ],
+        [
+          134.12399291992188,
+          141.080078125
+        ],
+        [
+          71.298828125,
+          141.080078125
+        ]
+      ]
+    },
+    {
+      "title": "Question 4",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          72.02399444580078,
+          398.7500915527344
+        ],
+        [
+          134.12399291992188,
+          397.154296875
+        ],
+        [
+          134.12399291992188,
+          410.7500915527344
+        ],
+        [
+          71.0078125,
+          410.7500915527344
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          99
+        ],
+        [
+          "Line",
+          26
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          65
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          79
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3616"
+}

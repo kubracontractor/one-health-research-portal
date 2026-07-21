@@ -1,0 +1,233 @@
+{
+  "table_of_contents": [
+    {
+      "title": "DETECTING NANOFLARE HEATING EVENTS IN SUBARCSECOND INTER-MOSS LOOPS USING Hi-C",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          56.25,
+          75.0
+        ],
+        [
+          555.0,
+          75.0
+        ],
+        [
+          555.0,
+          84.75
+        ],
+        [
+          55.283203125,
+          84.75
+        ]
+      ]
+    },
+    {
+      "title": "ABSTRACT",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          278.25,
+          213.0
+        ],
+        [
+          333.0,
+          213.0
+        ],
+        [
+          333.0,
+          220.5
+        ],
+        [
+          278.25,
+          220.5
+        ]
+      ]
+    },
+    {
+      "title": "1. INTRODUCTION",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          125.25,
+          415.72265625
+        ],
+        [
+          212.25,
+          415.72265625
+        ],
+        [
+          212.25,
+          425.25
+        ],
+        [
+          125.25,
+          425.25
+        ]
+      ]
+    },
+    {
+      "title": "2. DATA AND ANALYSIS",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          112.5,
+          424.23046875
+        ],
+        [
+          224.25,
+          424.23046875
+        ],
+        [
+          224.25,
+          433.5
+        ],
+        [
+          112.5,
+          433.5
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          103
+        ],
+        [
+          "Span",
+          65
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          86
+        ],
+        [
+          "Span",
+          62
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          55
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1096"
+}

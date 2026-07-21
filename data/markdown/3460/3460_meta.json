@@ -1,0 +1,155 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Knowing your click from your clunk: Is current DDH screening fit for\npurpose?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          88.759765625,
+          73.5927734375
+        ],
+        [
+          466.37200927734375,
+          73.5927734375
+        ],
+        [
+          466.37200927734375,
+          99.7330322265625
+        ],
+        [
+          88.759765625,
+          99.7330322265625
+        ]
+      ]
+    },
+    {
+      "title": "REFERENCES:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          89.341796875,
+          202.052978515625
+        ],
+        [
+          164.78399658203125,
+          201.0439453125
+        ],
+        [
+          164.78399658203125,
+          214.052978515625
+        ],
+        [
+          88.177734375,
+          214.052978515625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          978
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          936
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          620
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3460"
+}

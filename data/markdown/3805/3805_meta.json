@@ -1,0 +1,333 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CORRECTION\nOpen Access",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          61.6953125,
+          89.99169921875
+        ],
+        [
+          535.5146484375,
+          89.99169921875
+        ],
+        [
+          535.5146484375,
+          104.7147216796875
+        ],
+        [
+          60.53125,
+          104.7147216796875
+        ]
+      ]
+    },
+    {
+      "title": "Correction: Who are the chiropractic \nstudents favouring a limitless scope of practice? \nExploring the relationship with personality, \nmagical thinking, and academic achievement",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          56.62199783325195,
+          119.62274169921875
+        ],
+        [
+          537.7427978515625,
+          118.57275390625
+        ],
+        [
+          537.7427978515625,
+          221.5987548828125
+        ],
+        [
+          55.875,
+          221.5987548828125
+        ]
+      ]
+    },
+    {
+      "title": "Correction to: Chiropractic & Manual Therapies (2022) 30:30 \nhttps://doi.org/10.1186/s12998-022-00440-6",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          56.45703125,
+          300.87353515625
+        ],
+        [
+          291.44000244140625,
+          299.32861328125
+        ],
+        [
+          291.44000244140625,
+          321.195556640625
+        ],
+        [
+          55.29296875,
+          321.72998046875
+        ]
+      ]
+    },
+    {
+      "title": "Te Reference section with the alterations should be:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          64.0234375,
+          88.060546875
+        ],
+        [
+          279.692138671875,
+          88.060546875
+        ],
+        [
+          279.692138671875,
+          99.4415283203125
+        ],
+        [
+          62.859375,
+          99.4415283203125
+        ]
+      ]
+    },
+    {
+      "title": "Author details",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          55.875,
+          466.95263671875
+        ],
+        [
+          102.64540100097656,
+          466.95263671875
+        ],
+        [
+          102.64540100097656,
+          476.45379638671875
+        ],
+        [
+          54.7109375,
+          476.45379638671875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          58.203125,
+          549.60595703125
+        ],
+        [
+          185.0859375,
+          548.06103515625
+        ],
+        [
+          183.921875,
+          556.55810546875
+        ],
+        [
+          57.0390625,
+          558.10302734375
+        ]
+      ]
+    },
+    {
+      "title": "Reference",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          56.45703125,
+          585.13916015625
+        ],
+        [
+          89.05078125,
+          583.59423828125
+        ],
+        [
+          88.96465301513672,
+          594.4537658691406
+        ],
+        [
+          55.29296875,
+          594.4537658691406
+        ]
+      ]
+    },
+    {
+      "title": "Publisher's Note",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          56.45703125,
+          643.84619140625
+        ],
+        [
+          130.89410400390625,
+          643.84619140625
+        ],
+        [
+          130.89410400390625,
+          654.9976959228516
+        ],
+        [
+          55.29296875,
+          654.9976959228516
+        ]
+      ]
+    },
+    {
+      "title": "Ready to submit y your research ? Choose BMC and benefit from:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          315.4609375,
+          595.95361328125
+        ],
+        [
+          497.344970703125,
+          594.40869140625
+        ],
+        [
+          497.344970703125,
+          604.4227600097656
+        ],
+        [
+          314.296875,
+          604.45068359375
+        ]
+      ]
+    },
+    {
+      "title": "At BMC, research is always in progress.",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          317.498046875,
+          690.96630859375
+        ],
+        [
+          446.8493957519531,
+          689.42138671875
+        ],
+        [
+          446.8493957519531,
+          699.1545867919922
+        ],
+        [
+          316.333984375,
+          699.46337890625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          170
+        ],
+        [
+          "Line",
+          75
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          171
+        ],
+        [
+          "Line",
+          64
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "SectionHeader",
+          7
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3805"
+}

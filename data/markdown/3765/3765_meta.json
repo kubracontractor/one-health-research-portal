@@ -1,0 +1,266 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Pharmacological, psychological, and non-invasive brain stimulation interventions for \ntreating depression after stroke",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          73.181640625
+        ],
+        [
+          520.1818237304688,
+          73.181640625
+        ],
+        [
+          520.1818237304688,
+          103.45928955078125
+        ],
+        [
+          71.58984375,
+          103.45928955078125
+        ]
+      ]
+    },
+    {
+      "title": "Search methods",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.58984375,
+          138.37933349609375
+        ],
+        [
+          157.7164764404297,
+          136.9072265625
+        ],
+        [
+          157.7164764404297,
+          149.4193115234375
+        ],
+        [
+          71.58984375,
+          149.4193115234375
+        ]
+      ]
+    },
+    {
+      "title": "Selection criteria",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.58984375,
+          206.05926513671875
+        ],
+        [
+          160.796630859375,
+          205.1552734375
+        ],
+        [
+          160.796630859375,
+          217.0992431640625
+        ],
+        [
+          71.58984375,
+          217.0992431640625
+        ]
+      ]
+    },
+    {
+      "title": "Results",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          72.02399444580078,
+          373.7197265625
+        ],
+        [
+          111.87825012207031,
+          373.7197265625
+        ],
+        [
+          111.87825012207031,
+          385.00927734375
+        ],
+        [
+          71.298828125,
+          385.00927734375
+        ]
+      ]
+    },
+    {
+      "title": "Discussion",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          72.02399444580078,
+          110.5947265625
+        ],
+        [
+          130.83407592773438,
+          108.9501953125
+        ],
+        [
+          130.83407592773438,
+          121.69927978515625
+        ],
+        [
+          71.298828125,
+          121.69927978515625
+        ]
+      ]
+    },
+    {
+      "title": "Disclosures",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          72.02399444580078,
+          327.6728515625
+        ],
+        [
+          134.56561279296875,
+          326.0283203125
+        ],
+        [
+          134.56561279296875,
+          338.9292907714844
+        ],
+        [
+          71.0078125,
+          338.9292907714844
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.880859375,
+          515.9716796875
+        ],
+        [
+          131.4412841796875,
+          515.9716796875
+        ],
+        [
+          131.4412841796875,
+          527.3492736816406
+        ],
+        [
+          71.880859375,
+          527.3492736816406
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          81
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          80
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3765"
+}

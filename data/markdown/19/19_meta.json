@@ -1,0 +1,178 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Bioinformatic analysis of Fasciola hepatica genome",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          85.22399139404297,
+          242.7099609375
+        ],
+        [
+          510.44140625,
+          242.1572265625
+        ],
+        [
+          510.2746887207031,
+          262.75
+        ],
+        [
+          84.39453125,
+          262.75
+        ]
+      ]
+    },
+    {
+      "title": "ABSTRACT",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          270.64453125,
+          74.47998046875
+        ],
+        [
+          323.7020263671875,
+          73.181640625
+        ],
+        [
+          323.7020263671875,
+          86.47998046875
+        ],
+        [
+          270.64453125,
+          86.47998046875
+        ]
+      ]
+    },
+    {
+      "title": "ACKNOWLEDGMENTS",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          242.125,
+          74.5999755859375
+        ],
+        [
+          352.3340148925781,
+          73.181640625
+        ],
+        [
+          352.3340148925781,
+          86.5999755859375
+        ],
+        [
+          242.125,
+          86.5999755859375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          18
+        ],
+        [
+          "Line",
+          6
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          164
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          57
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\19"
+}

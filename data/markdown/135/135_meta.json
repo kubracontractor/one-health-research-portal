@@ -1,0 +1,179 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Baby Buddy app evaluation\u2014effective uplift in breast feeding \ndespite unclear mechanism",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.858299255371094,
+          93.78759765625
+        ],
+        [
+          522.2694702148438,
+          93.78759765625
+        ],
+        [
+          522.2694702148438,
+          133.60113525390625
+        ],
+        [
+          53.858299255371094,
+          133.60113525390625
+        ]
+      ]
+    },
+    {
+      "title": "Acknowledgments",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          316.078125,
+          527.31201171875
+        ],
+        [
+          408.8636169433594,
+          525.75537109375
+        ],
+        [
+          408.8636169433594,
+          536.8581848144531
+        ],
+        [
+          316.078125,
+          536.8581848144531
+        ]
+      ]
+    },
+    {
+      "title": "Footnote",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          317.48028564453125,
+          579.45947265625
+        ],
+        [
+          361.1004638671875,
+          579.45947265625
+        ],
+        [
+          361.1004638671875,
+          590.4823760986328
+        ],
+        [
+          317.48028564453125,
+          590.4823760986328
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.858299255371094,
+          372.8154296875
+        ],
+        [
+          110.25125122070312,
+          371.2587890625
+        ],
+        [
+          110.25125122070312,
+          382.9208984375
+        ],
+        [
+          52.6796875,
+          382.9208984375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          174
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          122
+        ],
+        [
+          "Line",
+          51
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\135"
+}

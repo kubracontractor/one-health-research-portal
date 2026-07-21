@@ -1,0 +1,344 @@
+{
+  "table_of_contents": [
+    {
+      "title": "OPEN ACCESS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          48.599609375,
+          158.8857421875
+        ],
+        [
+          96.79754638671875,
+          158.8857421875
+        ],
+        [
+          96.79754638671875,
+          168.33428955078125
+        ],
+        [
+          48.599609375,
+          168.33428955078125
+        ]
+      ]
+    },
+    {
+      "title": "CITATION",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          49.181640625,
+          267.96533203125
+        ],
+        [
+          75.29170227050781,
+          267.96533203125
+        ],
+        [
+          75.29170227050781,
+          276.5916748046875
+        ],
+        [
+          48.017578125,
+          276.5916748046875
+        ]
+      ]
+    },
+    {
+      "title": "COPYRIGHT",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          49.181640625,
+          335.47119140625
+        ],
+        [
+          82.357421875,
+          335.47119140625
+        ],
+        [
+          81.71194458007812,
+          344.33465576171875
+        ],
+        [
+          48.017578125,
+          344.33465576171875
+        ]
+      ]
+    },
+    {
+      "title": "Editorial: Genetic and\nenvironmental interactions in\noral disease: advancing\ndiagnostic and therapeutic\nstrategies",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          221.06719970703125,
+          123.89794921875
+        ],
+        [
+          505.4740295410156,
+          122.25146484375
+        ],
+        [
+          505.4740295410156,
+          245.7894287109375
+        ],
+        [
+          220.0078125,
+          245.7894287109375
+        ]
+      ]
+    },
+    {
+      "title": "KEYWORDS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          220.298828125,
+          354.40576171875
+        ],
+        [
+          251.55259704589844,
+          354.40576171875
+        ],
+        [
+          251.55259704589844,
+          362.4156494140625
+        ],
+        [
+          220.298828125,
+          362.4156494140625
+        ]
+      ]
+    },
+    {
+      "title": "Editorial on the Research Topic",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          236.0070037841797,
+          438.37646484375
+        ],
+        [
+          364.8421936035156,
+          438.37646484375
+        ],
+        [
+          364.8421936035156,
+          449.4737243652344
+        ],
+        [
+          236.0070037841797,
+          449.4737243652344
+        ]
+      ]
+    },
+    {
+      "title": "Author contributions",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          303.8203125,
+          152.71142578125
+        ],
+        [
+          434.8213806152344,
+          151.06494140625
+        ],
+        [
+          434.8213806152344,
+          166.41168212890625
+        ],
+        [
+          302.65625,
+          166.41168212890625
+        ]
+      ]
+    },
+    {
+      "title": "Conflict of interest",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          304.6410217285156,
+          236.68212890625
+        ],
+        [
+          421.681640625,
+          235.03564453125
+        ],
+        [
+          421.235107421875,
+          250.73260498046875
+        ],
+        [
+          303.529296875,
+          250.73260498046875
+        ]
+      ]
+    },
+    {
+      "title": "Generative AI statement",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          304.40234375,
+          329.70849609375
+        ],
+        [
+          454.56640625,
+          328.06201171875
+        ],
+        [
+          454.51885986328125,
+          344.5576171875
+        ],
+        [
+          303.23828125,
+          344.5576171875
+        ]
+      ]
+    },
+    {
+      "title": "Publisher's note",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          304.6410217285156,
+          402.15380859375
+        ],
+        [
+          404.220703125,
+          400.50732421875
+        ],
+        [
+          403.6895446777344,
+          416.37762451171875
+        ],
+        [
+          304.6410217285156,
+          416.37762451171875
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          49.697998046875,
+          538.81201171875
+        ],
+        [
+          119.31640625,
+          537.16552734375
+        ],
+        [
+          119.31640625,
+          552.80859375
+        ],
+        [
+          49.697998046875,
+          552.80859375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          197
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "Text",
+          13
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          306
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\143"
+}

@@ -1,0 +1,274 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Who am I?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          75.37298583984375
+        ],
+        [
+          143.3603515625,
+          74.4150390625
+        ],
+        [
+          143.3603515625,
+          91.3330078125
+        ],
+        [
+          71.58984375,
+          91.3330078125
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          187.2047119140625
+        ],
+        [
+          127.93661499023438,
+          186.654296875
+        ],
+        [
+          127.93661499023438,
+          203.16473388671875
+        ],
+        [
+          71.298828125,
+          203.16473388671875
+        ]
+      ]
+    },
+    {
+      "title": "Relevance statement",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          709.3997955322266
+        ],
+        [
+          215.668701171875,
+          708.79296875
+        ],
+        [
+          215.668701171875,
+          725.3598022460938
+        ],
+        [
+          71.298828125,
+          725.3598022460938
+        ]
+      ]
+    },
+    {
+      "title": "Accessible summary",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          70.716796875,
+          438.965576171875
+        ],
+        [
+          206.17092895507812,
+          437.4453125
+        ],
+        [
+          206.17092895507812,
+          454.9255676269531
+        ],
+        [
+          70.716796875,
+          454.9255676269531
+        ]
+      ]
+    },
+    {
+      "title": "What is known on the subject?",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          72.0,
+          480.2381286621094
+        ],
+        [
+          276.9503173828125,
+          478.9697265625
+        ],
+        [
+          276.9503173828125,
+          496.1981201171875
+        ],
+        [
+          71.0078125,
+          496.2373046875
+        ]
+      ]
+    },
+    {
+      "title": "What the paper adds to existing knowledge?",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.58984375,
+          117.1728515625
+        ],
+        [
+          368.49407958984375,
+          117.1728515625
+        ],
+        [
+          368.49407958984375,
+          133.44561767578125
+        ],
+        [
+          70.42578125,
+          133.44561767578125
+        ]
+      ]
+    },
+    {
+      "title": "What are the implications for practice?",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          70.716796875,
+          407.76605224609375
+        ],
+        [
+          331.37762451171875,
+          406.19921875
+        ],
+        [
+          331.37762451171875,
+          423.7260437011719
+        ],
+        [
+          69.552734375,
+          423.7260437011719
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          65
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          47
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\163"
+}

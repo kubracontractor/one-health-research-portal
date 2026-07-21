@@ -1,0 +1,245 @@
+{
+  "table_of_contents": [
+    {
+      "title": "2 pH dependent antimicrobial peptides and proteins,",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          51.042821158690174,
+          98.97061442564559
+        ],
+        [
+          499.91939546599497,
+          99.9052734375
+        ],
+        [
+          499.91939546599497,
+          119.96438112199465
+        ],
+        [
+          51.042821158690174,
+          120.4619140625
+        ]
+      ]
+    },
+    {
+      "title": "their mechanisms of action and potential as",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          54.12890625,
+          123.71326803205699
+        ],
+        [
+          435.3652392947103,
+          123.71326803205699
+        ],
+        [
+          435.3652392947103,
+          142.45770258236865
+        ],
+        [
+          52.96484375,
+          143.896484375
+        ]
+      ]
+    },
+    {
+      "title": "4 therapeutic agents",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.255859375,
+          149.9554764024933
+        ],
+        [
+          228.94206549118388,
+          149.2412109375
+        ],
+        [
+          228.94206549118388,
+          166.5087890625
+        ],
+        [
+          52.091796875,
+          168.1533203125
+        ]
+      ]
+    },
+    {
+      "title": "1. Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          63.150390625,
+          769.640625
+        ],
+        [
+          144.87153652392948,
+          769.640625
+        ],
+        [
+          144.87153652392948,
+          779.7684772929653
+        ],
+        [
+          63.150390625,
+          779.7684772929653
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          127
+        ],
+        [
+          "Span",
+          79
+        ],
+        [
+          "Text",
+          35
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          186
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          251
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "TableCell",
+          64
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\203"
+}

@@ -1,0 +1,162 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Journal of Cystic Fibrosis",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          241.833984375,
+          93.73828125
+        ],
+        [
+          353.58587646484375,
+          93.73828125
+        ],
+        [
+          353.58587646484375,
+          105.46002197265625
+        ],
+        [
+          240.669921875,
+          105.46002197265625
+        ]
+      ]
+    },
+    {
+      "title": "Editorial",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          276.77001953125,
+          155.01995849609375
+        ],
+        [
+          318.67401123046875,
+          153.763671875
+        ],
+        [
+          318.67401123046875,
+          167.01995849609375
+        ],
+        [
+          276.173828125,
+          167.01995849609375
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          70.134765625,
+          678.5399932861328
+        ],
+        [
+          120.8227310180664,
+          677.1357421875
+        ],
+        [
+          120.8227310180664,
+          689.5799865722656
+        ],
+        [
+          70.134765625,
+          689.5799865722656
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          9
+        ],
+        [
+          "Line",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          138
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          88
+        ],
+        [
+          "Line",
+          30
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3468"
+}

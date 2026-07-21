@@ -1,0 +1,221 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Correspondence to:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          28.715200424194336,
+          202.3203125
+        ],
+        [
+          94.09919738769531,
+          202.3203125
+        ],
+        [
+          94.09919738769531,
+          211.966064453125
+        ],
+        [
+          28.51953125,
+          211.966064453125
+        ]
+      ]
+    },
+    {
+      "title": "THE UNKNOWN COST OF HEALTH TOURISTS\nAND HEALTH TOURISM TO THE NHS",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          28.228515625,
+          241.2421875
+        ],
+        [
+          184.794921875,
+          241.2421875
+        ],
+        [
+          183.630859375,
+          264.1913757324219
+        ],
+        [
+          27.064453125,
+          264.1913757324219
+        ]
+      ]
+    },
+    {
+      "title": "THE POTENTIAL RISKS OF HEALTH TOURISM \nFOR PUBLIC AND PRIVATE DENTISTRY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          387.341796875,
+          306.6015625
+        ],
+        [
+          547.7520751953125,
+          305.1328125
+        ],
+        [
+          547.7520751953125,
+          329.1913757324219
+        ],
+        [
+          387.341796875,
+          329.1913757324219
+        ]
+      ]
+    },
+    {
+      "title": "THE CHALLENGE OF HEALTHCARE REGULATION \nIN A GLOBALISED WORLD",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          394.03515625,
+          319.8203125
+        ],
+        [
+          566.6513671875,
+          318.3515625
+        ],
+        [
+          566.6513671875,
+          342.1913757324219
+        ],
+        [
+          394.03515625,
+          342.1913757324219
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          28
+        ],
+        [
+          "Line",
+          11
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          281
+        ],
+        [
+          "Line",
+          122
+        ],
+        [
+          "Text",
+          20
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          289
+        ],
+        [
+          "Line",
+          121
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\193"
+}

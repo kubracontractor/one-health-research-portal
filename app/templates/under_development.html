@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}Coming Soon - ULan OneHub{% endblock %}
+
+{% block content %}
+<div class="coming-soon-wrap">
+    <div class="coming-soon-icon">
+        <i class="ti ti-clock"></i>
+    </div>
+    <h2 class="coming-soon-title">Coming Soon</h2>
+    <p class="coming-soon-text">This section is currently being developed and will be available before the July launch.</p>
+    <a href="{{ url_for('index') }}" class="btn-primary-green">
+        <i class="ti ti-arrow-left"></i> Back to homepage
+    </a>
+</div>
+{% endblock %}

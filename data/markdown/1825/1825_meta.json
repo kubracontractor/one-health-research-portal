@@ -1,0 +1,96 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Comparison of micronutrient intakes in adult females in the north-west of\nEngland following omnivorous, vegetarian and vegan diets",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.53904282115869,
+          100.80078125
+        ],
+        [
+          542.705289672544,
+          98.96883852691218
+        ],
+        [
+          542.705289672544,
+          131.95845136921622
+        ],
+        [
+          46.53904282115869,
+          133.3671875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          72
+        ],
+        [
+          "Span",
+          40
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1825"
+}

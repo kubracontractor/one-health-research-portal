@@ -1,0 +1,135 @@
+{
+  "table_of_contents": [
+    {
+      "title": "DEVELOPING\nA SENSE\nOF PLACE",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          58.56610169491526,
+          105.6953125
+        ],
+        [
+          385.935593220339,
+          104.3984375
+        ],
+        [
+          385.935593220339,
+          257.4296875
+        ],
+        [
+          58.56610169491526,
+          258.7265625
+        ]
+      ]
+    },
+    {
+      "title": "Developing a Sense of Place",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          68.03150177001953,
+          90.45703125
+        ],
+        [
+          286.223876953125,
+          89.16015625
+        ],
+        [
+          286.223876953125,
+          109.86322021484375
+        ],
+        [
+          67.70458984375,
+          109.86322021484375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          10
+        ],
+        [
+          "Span",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          33
+        ],
+        [
+          "Form",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Line",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\2413"
+}

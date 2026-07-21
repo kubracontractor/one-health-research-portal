@@ -1,0 +1,271 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Review Article",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          50.73299789428711,
+          135.14349365234375
+        ],
+        [
+          150.0681610107422,
+          134.19140625
+        ],
+        [
+          150.0681610107422,
+          153.0762939453125
+        ],
+        [
+          50.73299789428711,
+          153.0762939453125
+        ]
+      ]
+    },
+    {
+      "title": "Basic Research Tools for Earthworm Ecology",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          50.47460937499999,
+          159.04791259765625
+        ],
+        [
+          388.537109375,
+          157.78125
+        ],
+        [
+          387.76397705078125,
+          176.980712890625
+        ],
+        [
+          49.30078124999999,
+          176.980712890625
+        ]
+      ]
+    },
+    {
+      "title": "Kevin R. Butt and Niki Grigoropoulou",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          85.689453125,
+          208.29473876953125
+        ],
+        [
+          279.5516662597656,
+          206.89453125
+        ],
+        [
+          279.5516662597656,
+          220.24981689453125
+        ],
+        [
+          85.689453125,
+          220.24981689453125
+        ]
+      ]
+    },
+    {
+      "title": "1. Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          50.73299789428711,
+          494.2337341308594
+        ],
+        [
+          128.1494140625,
+          493.06640625
+        ],
+        [
+          128.1494140625,
+          506.1888427734375
+        ],
+        [
+          50.73299789428711,
+          506.1888427734375
+        ]
+      ]
+    },
+    {
+      "title": "2. Collection Techniques\n(First Catch Your Earthworm)",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          50.18115234374999,
+          401.4140625
+        ],
+        [
+          213.93017578124997,
+          401.4140625
+        ],
+        [
+          212.85972595214844,
+          427.268310546875
+        ],
+        [
+          49.00732421874999,
+          427.268310546875
+        ]
+      ]
+    },
+    {
+      "title": "3. Burrowing and Burrow Morphology",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          308.42333984375,
+          404.7557373046875
+        ],
+        [
+          503.86572265624994,
+          403.34765625
+        ],
+        [
+          503.86572265624994,
+          416.7108459472656
+        ],
+        [
+          308.42333984375,
+          416.7108459472656
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          142
+        ],
+        [
+          "Line",
+          68
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          4
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          256
+        ],
+        [
+          "Line",
+          98
+        ],
+        [
+          "TableCell",
+          92
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          219
+        ],
+        [
+          "Line",
+          87
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "PictureGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\2103"
+}

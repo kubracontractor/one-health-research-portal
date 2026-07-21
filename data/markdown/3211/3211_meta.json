@@ -1,0 +1,209 @@
+{
+  "table_of_contents": [
+    {
+      "title": "The North of England in British Wartime Film, 1941 to 1946.",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          148.126953125,
+          74.00390625
+        ],
+        [
+          446.2300109863281,
+          74.00390625
+        ],
+        [
+          446.2300109863281,
+          86.5
+        ],
+        [
+          148.126953125,
+          86.5
+        ]
+      ]
+    },
+    {
+      "title": "Alan Hughes, University of Central Lancashire",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          187.10000610351562,
+          100.7275390625
+        ],
+        [
+          408.1640625,
+          100.7275390625
+        ],
+        [
+          408.1640625,
+          113.3800048828125
+        ],
+        [
+          187.10000610351562,
+          113.3800048828125
+        ]
+      ]
+    },
+    {
+      "title": "The British film industry in 1941",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.880859375,
+          377.0087890625
+        ],
+        [
+          225.67198181152344,
+          375.3642578125
+        ],
+        [
+          225.67198181152344,
+          389.1700134277344
+        ],
+        [
+          71.880859375,
+          389.1700134277344
+        ]
+      ]
+    },
+    {
+      "title": "The North in film, 1927 to 1940.",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.30982367758186,
+          245.17720391807657
+        ],
+        [
+          228.94206549118388,
+          245.17720391807657
+        ],
+        [
+          228.94206549118388,
+          256.4238646482636
+        ],
+        [
+          71.30982367758186,
+          256.4238646482636
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          110
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Footnote",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          122
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "Footnote",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          52
+        ],
+        [
+          "Span",
+          28
+        ],
+        [
+          "Footnote",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3211"
+}

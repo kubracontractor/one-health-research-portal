@@ -1,0 +1,171 @@
+{% extends 'base.html' %}
+
+{% block title %}About | One Health Research Portal{% endblock %}
+
+{% block content %}
+
+<div class="container py-5" style="max-width: 1100px;">
+
+    <div class="info-card p-5">
+
+        <h1 class="hero-title text-center mb-4"
+            style="color:#006250; font-size:42px;">
+            About the One Health Research Portal
+        </h1>
+
+        <p class="lead text-center mb-5" style="font-size:18px; color:#666;">
+            A central platform for discovering and exploring One Health research
+            conducted at the University of Lancashire.
+        </p>
+
+        <hr class="divider">
+
+        <h2 class="section-label">About the Portal</h2>
+
+        <p>
+            The One Health Research Portal has been developed to support the
+            discovery, exploration, and visibility of One Health-related research
+            undertaken across the University of Lancashire.
+        </p>
+
+        <p>
+            The portal brings together research outputs from multiple disciplines,
+            enabling users to search, browse, and access publications spanning
+            human, animal, plant, and environmental health. By providing a single
+            point of access to institutional research, the portal aims to promote
+            interdisciplinary collaboration and facilitate knowledge sharing across
+            the One Health community.
+        </p>
+
+        <hr class="divider">
+
+        <h2 class="section-label">What is One Health?</h2>
+
+        <div class="abstract-box">
+
+           One Health is an integrated, collaborative approach that recognises
+            the interconnection between
+            <strong>Human Health</strong>,
+            <strong>Animal Health</strong>,
+            <strong>Plant Health</strong>, and the
+            <strong>Environment</strong>.
+
+            <br><br>
+
+            Many of today's global challenges - including emerging infectious
+            diseases, antimicrobial resistance, food security, biodiversity loss,
+            and climate change - require coordinated action across multiple
+            sectors and disciplines.
+
+        </div>
+
+        <hr class="divider">
+
+        <h2 class="section-label">Portal Features</h2>
+
+        <div class="row g-4 mt-2">
+
+            <div class="col-md-6">
+
+                <a href="{{ url_for('index') }}"
+                class="text-decoration-none text-dark">
+
+                    <div class="info-card">
+
+                        <h4 class="info-title">
+                            <i class="ti ti-search"></i>
+                            Search Research
+                        </h4>
+
+                        <p class="info-text">
+                            Search and discover One Health research publications
+                            using keywords, topics, authors, and categories.
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+            <div class="col-md-6">
+                <div class="info-card">
+                    <h4 class="info-title">
+                        <i class="ti ti-filter"></i>
+                        Browse and Filter
+                    </h4>
+
+                    <p class="info-text">
+                        Explore research outputs by category and publication year.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="info-card">
+                    <h4 class="info-title">
+                        <i class="ti ti-users"></i>
+                        Support Collaboration
+                    </h4>
+
+                    <p class="info-text">
+                        Identify researchers and explore interdisciplinary
+                        research activity across the institution.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="info-card">
+                    <h4 class="info-title">
+                        <i class="ti ti-brain"></i>
+                        Intelligent Search
+                    </h4>
+
+                    <p class="info-text">
+                        Enhanced search functionality uses machine learning
+                        techniques to improve the relevance of search results.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="divider">
+
+        <h2 class="section-label">Research Categories</h2>
+
+        <div class="category-chips mt-3">
+
+            {% for cat, colour in categories.items() %}
+            <span class="category-chip"
+                  style="background: {{ colour }};
+                         color:white;
+                         border-color: {{ colour }};">
+                {{ cat }}
+            </span>
+            {% endfor %}
+
+        </div>
+
+        <hr class="divider">
+
+        <h2 class="section-label">Current Development Status</h2>
+
+        <p>
+            The One Health Research Portal is currently under active development
+            as part of an ongoing internship project. Additional functionality,
+            resources, and content will continue to be incorporated based on
+            stakeholder engagement and user feedback.
+        </p>
+
+        <p>
+            We welcome feedback to help improve the portal and ensure that it
+            effectively supports the One Health research community.
+        </p>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,205 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Special Section:\nQuo Vadis? Mapping the Future of Bioethics",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          61.69921875,
+          49.921875
+        ],
+        [
+          348.2759895324707,
+          49.921875
+        ],
+        [
+          348.2759895324707,
+          77.11248779296875
+        ],
+        [
+          61.69921875,
+          77.11248779296875
+        ]
+      ]
+    },
+    {
+      "title": "Too Early for Global Ethics?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          62.8857421875,
+          90.0
+        ],
+        [
+          280.46953201293945,
+          90.0
+        ],
+        [
+          280.46953201293945,
+          108.354736328125
+        ],
+        [
+          61.9365234375,
+          108.354736328125
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          63.59765625,
+          230.2734375
+        ],
+        [
+          122.51102066040039,
+          228.8671875
+        ],
+        [
+          122.51102066040039,
+          240.85638427734375
+        ],
+        [
+          63.59765625,
+          240.85638427734375
+        ]
+      ]
+    },
+    {
+      "title": "The Definition of Global Ethics",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          63.123046875,
+          575.5078125
+        ],
+        [
+          215.7003059387207,
+          575.5078125
+        ],
+        [
+          215.7003059387207,
+          585.8443756103516
+        ],
+        [
+          62.173828125,
+          585.8443756103516
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          104
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          179
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          139
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1137"
+}

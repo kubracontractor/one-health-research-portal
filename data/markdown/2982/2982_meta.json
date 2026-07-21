@@ -1,0 +1,233 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Choosing the place of death: \nEmpowering motor neurone disease/\namyotrophic lateral sclerosis patients in \nend-of-life care decision making",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          60.822265625,
+          92.9949951171875
+        ],
+        [
+          402.7062072753906,
+          91.8837890625
+        ],
+        [
+          402.7062072753906,
+          170.989013671875
+        ],
+        [
+          60.822265625,
+          171.7490234375
+        ]
+      ]
+    },
+    {
+      "title": "Corresponding author:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          313.0157165527344,
+          683.5068359375
+        ],
+        [
+          399.85546875,
+          683.5068359375
+        ],
+        [
+          398.69140625,
+          693.3341522216797
+        ],
+        [
+          312.55078125,
+          693.3341522216797
+        ]
+      ]
+    },
+    {
+      "title": "Declaration of conflicting interests",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          48.890625,
+          715.1527252197266
+        ],
+        [
+          210.7462921142578,
+          713.7470703125
+        ],
+        [
+          210.7462921142578,
+          725.1527252197266
+        ],
+        [
+          48.890625,
+          725.1527252197266
+        ]
+      ]
+    },
+    {
+      "title": "Ethics",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          300.2597961425781,
+          391.04266357421875
+        ],
+        [
+          328.47979736328125,
+          389.6337890625
+        ],
+        [
+          328.47979736328125,
+          401.04266357421875
+        ],
+        [
+          299.455078125,
+          401.04266357421875
+        ]
+      ]
+    },
+    {
+      "title": "Funding",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          300.2597961425781,
+          453.60351562499994
+        ],
+        [
+          337.74981689453125,
+          453.60351562499994
+        ],
+        [
+          337.74981689453125,
+          464.04266357421875
+        ],
+        [
+          299.1640625,
+          464.04266357421875
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          299.74609375,
+          504.00390624999994
+        ],
+        [
+          351.70977783203125,
+          504.00390624999994
+        ],
+        [
+          351.70977783203125,
+          516.0426635742188
+        ],
+        [
+          298.58203125,
+          516.0426635742188
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          180
+        ],
+        [
+          "Line",
+          89
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          137
+        ],
+        [
+          "Line",
+          58
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\2982"
+}

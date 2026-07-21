@@ -1,0 +1,174 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Voices for change",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          33.874000549316406,
+          63.44085693359375
+        ],
+        [
+          561.8148803710938,
+          63.44085693359375
+        ],
+        [
+          561.8148803710938,
+          149.2412109375
+        ],
+        [
+          33.874000549316406,
+          149.2412109375
+        ]
+      ]
+    },
+    {
+      "title": "Anne Hunt, Stella Elston and Jo Galloway",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          187.9685821533203,
+          34.53515625
+        ],
+        [
+          561.298828125,
+          34.53515625
+        ],
+        [
+          560.5242919921875,
+          54.90869140625
+        ],
+        [
+          187.099609375,
+          54.90869140625
+        ]
+      ]
+    },
+    {
+      "title": "Voices for change",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          33.874000549316406,
+          63.44085693359375
+        ],
+        [
+          561.8148803710938,
+          63.44085693359375
+        ],
+        [
+          561.8148803710938,
+          148.4189453125
+        ],
+        [
+          33.874000549316406,
+          150.0634765625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          11
+        ],
+        [
+          "Line",
+          6
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          32
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          7
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\4028"
+}

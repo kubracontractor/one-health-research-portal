@@ -1,0 +1,224 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Corresponding Author:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          153.67510986328125
+        ],
+        [
+          165.1359100341797,
+          153.3525390625
+        ],
+        [
+          165.1359100341797,
+          163.69512939453125
+        ],
+        [
+          71.58984375,
+          164.0419921875
+        ]
+      ]
+    },
+    {
+      "title": "Disclosure Statement:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          211.275146484375
+        ],
+        [
+          168.14190673828125,
+          210.5
+        ],
+        [
+          168.14190673828125,
+          221.295166015625
+        ],
+        [
+          71.58984375,
+          221.295166015625
+        ]
+      ]
+    },
+    {
+      "title": "To The Editor",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.0078125,
+          73.19512939453125
+        ],
+        [
+          128.6931610107422,
+          71.9482421875
+        ],
+        [
+          128.6931610107422,
+          83.21514892578125
+        ],
+        [
+          71.0078125,
+          83.21514892578125
+        ]
+      ]
+    },
+    {
+      "title": "Compliance with Ethical Standards:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.298828125,
+          543.1064453125
+        ],
+        [
+          225.0179901123047,
+          543.1064453125
+        ],
+        [
+          225.0179901123047,
+          553.5150756835938
+        ],
+        [
+          70.134765625,
+          553.5150756835938
+        ]
+      ]
+    },
+    {
+      "title": "References:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.298828125,
+          84.775146484375
+        ],
+        [
+          122.00981903076172,
+          84.2822265625
+        ],
+        [
+          122.00981903076172,
+          94.795166015625
+        ],
+        [
+          71.298828125,
+          94.795166015625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          38
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          167
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          54
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1891"
+}

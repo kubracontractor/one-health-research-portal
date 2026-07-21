@@ -1,0 +1,281 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Comment",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.255859375,
+          56.1439208984375
+        ],
+        [
+          104.67601013183594,
+          54.6806640625
+        ],
+        [
+          104.67601013183594,
+          68.1439208984375
+        ],
+        [
+          53.255859375,
+          68.1439208984375
+        ]
+      ]
+    },
+    {
+      "title": "The erosion of mental health nursing: discussing the implications of the move \ntowards genericism",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.255859375,
+          84.273193359375
+        ],
+        [
+          518.34326171875,
+          83.87109375
+        ],
+        [
+          518.34326171875,
+          114.45599365234375
+        ],
+        [
+          52.091796875,
+          114.45599365234375
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.255859375,
+          171.763916015625
+        ],
+        [
+          98.6760025024414,
+          170.6201171875
+        ],
+        [
+          98.6760025024414,
+          183.763916015625
+        ],
+        [
+          53.255859375,
+          183.763916015625
+        ]
+      ]
+    },
+    {
+      "title": "Key words",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.837890625,
+          351.107421875
+        ],
+        [
+          112.02005004882812,
+          349.462890625
+        ],
+        [
+          112.02005004882812,
+          363.5238952636719
+        ],
+        [
+          52.673828125,
+          363.5238952636719
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          54.000091552734375,
+          420.9438781738281
+        ],
+        [
+          119.35328674316406,
+          419.7666015625
+        ],
+        [
+          119.35328674316406,
+          432.9438781738281
+        ],
+        [
+          52.96484375,
+          432.9438781738281
+        ]
+      ]
+    },
+    {
+      "title": "Precipitated by a necessity for change",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.837890625,
+          711.283935546875
+        ],
+        [
+          246.9456787109375,
+          710.4375
+        ],
+        [
+          246.9456787109375,
+          723.283935546875
+        ],
+        [
+          53.837890625,
+          723.283935546875
+        ]
+      ]
+    },
+    {
+      "title": "'Generic' mental health nursing and the potential loss of skills and knowledge",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          54.0,
+          470.6839294433594
+        ],
+        [
+          451.947265625,
+          470.6839294433594
+        ],
+        [
+          451.72796630859375,
+          482.6839294433594
+        ],
+        [
+          53.255859375,
+          482.6839294433594
+        ]
+      ]
+    },
+    {
+      "title": "The implications of accepting a generic curriculum",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          53.837890625,
+          664.3039398193359
+        ],
+        [
+          314.6185302734375,
+          663.568359375
+        ],
+        [
+          314.6185302734375,
+          676.3039398193359
+        ],
+        [
+          53.837890625,
+          676.3039398193359
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          111
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "Text",
+          6
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          160
+        ],
+        [
+          "Line",
+          46
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\148"
+}

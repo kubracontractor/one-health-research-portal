@@ -1,0 +1,345 @@
+{
+  "table_of_contents": [
+    {
+      "title": "A Research Agenda for the Chemistry of Fires at the Wildland-Urban Interface: A National Academies Consensus Report",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          49.540740740740745,
+          111.0
+        ],
+        [
+          556.2074074074075,
+          109.90283203125
+        ],
+        [
+          556.2074074074075,
+          143.53857421875
+        ],
+        [
+          49.540740740740745,
+          145.10302734375
+        ]
+      ]
+    },
+    {
+      "title": "\u25a0 AUTHOR INFORMATION",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          313.796875,
+          365.4460144042969
+        ],
+        [
+          441.7966613769531,
+          365.4460144042969
+        ],
+        [
+          441.7966613769531,
+          397.446044921875
+        ],
+        [
+          313.796875,
+          397.446044921875
+        ]
+      ]
+    },
+    {
+      "title": "Corresponding Authors",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          314.09375,
+          391.50439453125
+        ],
+        [
+          413.26904296875,
+          389.93994140625
+        ],
+        [
+          413.26904296875,
+          401.70599365234375
+        ],
+        [
+          314.09375,
+          401.70599365234375
+        ]
+      ]
+    },
+    {
+      "title": "Authors",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          314.984375,
+          488.50048828125
+        ],
+        [
+          348.3564758300781,
+          488.50048828125
+        ],
+        [
+          348.3564758300781,
+          499.89801025390625
+        ],
+        [
+          314.984375,
+          499.89801025390625
+        ]
+      ]
+    },
+    {
+      "title": "Notes",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          48.984375,
+          228.01904296875
+        ],
+        [
+          73.328125,
+          228.01904296875
+        ],
+        [
+          73.328125,
+          235.05908203125
+        ],
+        [
+          48.984375,
+          235.05908203125
+        ]
+      ]
+    },
+    {
+      "title": "ACKNOWLEDGMENTS",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          315.875,
+          147.0
+        ],
+        [
+          432.3555555555556,
+          146.2763671875
+        ],
+        [
+          432.3555555555556,
+          156.0
+        ],
+        [
+          315.875,
+          156.0
+        ]
+      ]
+    },
+    {
+      "title": "ABBREVIATIONS",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          315.2592592592593,
+          269.0859375
+        ],
+        [
+          407.5851851851852,
+          269.0859375
+        ],
+        [
+          407.5851851851852,
+          278.25
+        ],
+        [
+          315.2592592592593,
+          278.25
+        ]
+      ]
+    },
+    {
+      "title": "REFERENCES",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          315.875,
+          314.455078125
+        ],
+        [
+          390.320987654321,
+          314.455078125
+        ],
+        [
+          390.320987654321,
+          323.25
+        ],
+        [
+          314.6875,
+          323.25
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          99
+        ],
+        [
+          "Span",
+          35
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          1562
+        ],
+        [
+          "Line",
+          107
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          89
+        ],
+        [
+          "Span",
+          32
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\160"
+}

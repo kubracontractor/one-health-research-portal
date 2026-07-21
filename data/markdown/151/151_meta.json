@@ -1,0 +1,99 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Uni celebrates students' successes",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          121.353515625,
+          203.14825189113617
+        ],
+        [
+          474.1410242319107,
+          203.099609375
+        ],
+        [
+          474.1410242319107,
+          226.64825189113617
+        ],
+        [
+          121.353515625,
+          226.64825189113617
+        ]
+      ]
+    },
+    {
+      "title": "Please note:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          79.73828125,
+          506.1044921875
+        ],
+        [
+          143.80200445652008,
+          506.1044921875
+        ],
+        [
+          143.80200445652008,
+          517.7155431509018
+        ],
+        [
+          78.57421875,
+          517.7155431509018
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          78
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\151"
+}

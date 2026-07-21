@@ -1,0 +1,247 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Integrated rural development - do we \nneed a new approach?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          105.486328125,
+          131.80230712890625
+        ],
+        [
+          519.4944458007812,
+          131.80230712890625
+        ],
+        [
+          519.4944458007812,
+          185.625
+        ],
+        [
+          105.486328125,
+          185.625
+        ]
+      ]
+    },
+    {
+      "title": "Philip Kostov",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          256.693359375,
+          274.84686279296875
+        ],
+        [
+          367.01995849609375,
+          274.84686279296875
+        ],
+        [
+          367.01995849609375,
+          292.8126220703125
+        ],
+        [
+          256.693359375,
+          292.8126220703125
+        ]
+      ]
+    },
+    {
+      "title": "John Lingard",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          256.693359375,
+          357.6468200683594
+        ],
+        [
+          367.5589294433594,
+          357.6468200683594
+        ],
+        [
+          367.5589294433594,
+          375.6125793457031
+        ],
+        [
+          255.498046875,
+          375.6125793457031
+        ]
+      ]
+    },
+    {
+      "title": "Acknowledgements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          77.994140625,
+          601.9987945556641
+        ],
+        [
+          210.82444763183594,
+          601.34765625
+        ],
+        [
+          210.82444763183594,
+          617.9883270263672
+        ],
+        [
+          77.994140625,
+          617.9883270263672
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          278.5078125,
+          72.97906494140625
+        ],
+        [
+          344.1448974609375,
+          72.31640625
+        ],
+        [
+          344.1448974609375,
+          88.96856689453125
+        ],
+        [
+          278.5078125,
+          88.96856689453125
+        ]
+      ]
+    },
+    {
+      "title": "Non-technical summary",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          78.29296875,
+          72.703125
+        ],
+        [
+          247.66439819335938,
+          72.703125
+        ],
+        [
+          247.66439819335938,
+          88.96856689453125
+        ],
+        [
+          77.09765625,
+          88.96856689453125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          25
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          37
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          5
+        ],
+        [
+          "Line",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\2090"
+}

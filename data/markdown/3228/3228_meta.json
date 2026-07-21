@@ -1,0 +1,275 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Special Section: Vulnerability Revisited",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.0,
+          50.625
+        ],
+        [
+          312.0,
+          50.625
+        ],
+        [
+          312.0,
+          63.28125
+        ],
+        [
+          72.0,
+          63.28125
+        ]
+      ]
+    },
+    {
+      "title": "Vulnerability: Too Vague and Too Broad?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.666015625,
+          77.25
+        ],
+        [
+          378.75,
+          76.5
+        ],
+        [
+          378.75,
+          95.2734375
+        ],
+        [
+          71.666015625,
+          95.2734375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.9033203125,
+          191.25
+        ],
+        [
+          132.0,
+          190.1953125
+        ],
+        [
+          132.0,
+          199.5
+        ],
+        [
+          71.9033203125,
+          199.5
+        ]
+      ]
+    },
+    {
+      "title": "Vulnerability Definition: The Common Sense View",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.9033203125,
+          550.5
+        ],
+        [
+          312.0,
+          549.84375
+        ],
+        [
+          312.0,
+          559.5
+        ],
+        [
+          71.9033203125,
+          559.6875
+        ]
+      ]
+    },
+    {
+      "title": "Vulnerability Definition in Research Ethics",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          54.10546875,
+          361.7578125
+        ],
+        [
+          252.66707611083984,
+          360.3515625
+        ],
+        [
+          252.66707611083984,
+          372.4019966125488
+        ],
+        [
+          53.15625,
+          372.4019966125488
+        ]
+      ]
+    },
+    {
+      "title": "Vulnerability Definition: Combining Common Sense and Research Ethics",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          72.615234375,
+          70.3125
+        ],
+        [
+          411.85933685302734,
+          70.3125
+        ],
+        [
+          411.85933685302734,
+          81.2271614074707
+        ],
+        [
+          71.666015625,
+          81.2271614074707
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          55
+        ],
+        [
+          "Span",
+          19
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          108
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          124
+        ],
+        [
+          "Line",
+          48
+        ],
+        [
+          "TableCell",
+          20
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3228"
+}

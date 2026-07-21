@@ -1,0 +1,343 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Part 1. Health and social care: The link between social care deficiencies and health care pressures",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          70.716796875,
+          44.8134765625
+        ],
+        [
+          515.1032104492188,
+          44.8134765625
+        ],
+        [
+          515.1032104492188,
+          55.8800048828125
+        ],
+        [
+          70.716796875,
+          55.8800048828125
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          145.1298828125
+        ],
+        [
+          109.25447082519531,
+          145.1298828125
+        ],
+        [
+          109.25447082519531,
+          156.19000244140625
+        ],
+        [
+          71.58984375,
+          156.19000244140625
+        ]
+      ]
+    },
+    {
+      "title": "Key points",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.58984375,
+          282.4482421875
+        ],
+        [
+          115.40975189208984,
+          282.4482421875
+        ],
+        [
+          115.40975189208984,
+          293.6199951171875
+        ],
+        [
+          71.58984375,
+          293.6199951171875
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          429.6337890625
+        ],
+        [
+          126.296630859375,
+          429.6337890625
+        ],
+        [
+          126.296630859375,
+          441.3599853515625
+        ],
+        [
+          71.58984375,
+          441.3599853515625
+        ]
+      ]
+    },
+    {
+      "title": "Aims of commentary",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          311.38671875,
+          696.8701171875
+        ],
+        [
+          400.723388671875,
+          696.8701171875
+        ],
+        [
+          400.723388671875,
+          707.7900085449219
+        ],
+        [
+          311.38671875,
+          707.7900085449219
+        ]
+      ]
+    },
+    {
+      "title": "Methods of Spiers et al. (2019)",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.58984375,
+          99.0830078125
+        ],
+        [
+          199.30831909179688,
+          97.4384765625
+        ],
+        [
+          199.30831909179688,
+          109.26995849609375
+        ],
+        [
+          71.58984375,
+          109.26995849609375
+        ]
+      ]
+    },
+    {
+      "title": "Findings of Spiers et al. (2019)",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.58984375,
+          639.3115234375
+        ],
+        [
+          196.357177734375,
+          639.3115234375
+        ],
+        [
+          196.357177734375,
+          649.9500122070312
+        ],
+        [
+          71.58984375,
+          649.9500122070312
+        ]
+      ]
+    },
+    {
+      "title": "Commentary",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          310.22265625,
+          626.1552734375
+        ],
+        [
+          366.02276611328125,
+          626.1552734375
+        ],
+        [
+          366.02276611328125,
+          636.7500152587891
+        ],
+        [
+          310.22265625,
+          636.7500152587891
+        ]
+      ]
+    },
+    {
+      "title": "Questions for thoughts",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          310.8046875,
+          260.2470703125
+        ],
+        [
+          405.4842529296875,
+          258.6025390625
+        ],
+        [
+          405.4842529296875,
+          270.219970703125
+        ],
+        [
+          310.8046875,
+          270.219970703125
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          311.92999267578125,
+          397.154296875
+        ],
+        [
+          358.240234375,
+          397.154296875
+        ],
+        [
+          357.95513916015625,
+          407.8799743652344
+        ],
+        [
+          311.095703125,
+          407.8799743652344
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          180
+        ],
+        [
+          "Line",
+          70
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          330
+        ],
+        [
+          "Line",
+          107
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          274
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\138"
+}

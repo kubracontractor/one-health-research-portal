@@ -1,0 +1,135 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Special issue editorial: research informed practice; practice informed research",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          91.37890625,
+          72.7705078125
+        ],
+        [
+          503.4269714355469,
+          72.7705078125
+        ],
+        [
+          503.4269714355469,
+          84.5992431640625
+        ],
+        [
+          90.21484375,
+          84.5992431640625
+        ]
+      ]
+    },
+    {
+      "title": "@AmhpResearch",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          254.20999145507812,
+          127.57928466796875
+        ],
+        [
+          344.2743225097656,
+          126.2177734375
+        ],
+        [
+          344.2743225097656,
+          138.6192626953125
+        ],
+        [
+          254.20999145507812,
+          138.6192626953125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          78
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          79
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          75
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\103"
+}

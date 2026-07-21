@@ -1,0 +1,320 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Commentary",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.947265625,
+          229.32421875
+        ],
+        [
+          160.23838806152344,
+          229.32421875
+        ],
+        [
+          160.23838806152344,
+          241.10968017578125
+        ],
+        [
+          89.947265625,
+          241.10968017578125
+        ]
+      ]
+    },
+    {
+      "title": "Implications for practice and research",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.947265625,
+          256.0078125
+        ],
+        [
+          300.8525390625,
+          256.0078125
+        ],
+        [
+          300.8525390625,
+          267.5396728515625
+        ],
+        [
+          88.751953125,
+          267.5396728515625
+        ]
+      ]
+    },
+    {
+      "title": "Context",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.02399444580078,
+          363.12890625
+        ],
+        [
+          136.06256103515625,
+          363.12890625
+        ],
+        [
+          136.06256103515625,
+          374.9396667480469
+        ],
+        [
+          89.05078125,
+          374.9396667480469
+        ]
+      ]
+    },
+    {
+      "title": "Methods",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.02399444580078,
+          522.0796813964844
+        ],
+        [
+          137.44032287597656,
+          522.0796813964844
+        ],
+        [
+          137.44032287597656,
+          533.5996704101562
+        ],
+        [
+          89.05078125,
+          533.5996704101562
+        ]
+      ]
+    },
+    {
+      "title": "Findings",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.947265625,
+          706.53515625
+        ],
+        [
+          138.02783203125,
+          706.53515625
+        ],
+        [
+          138.02783203125,
+          718.7856826782227
+        ],
+        [
+          89.947265625,
+          718.7856826782227
+        ]
+      ]
+    },
+    {
+      "title": "Author's Commentary",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          88.751953125,
+          245.1796875
+        ],
+        [
+          210.7476806640625,
+          245.1796875
+        ],
+        [
+          210.7476806640625,
+          256.94964599609375
+        ],
+        [
+          88.751953125,
+          256.94964599609375
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          89.349609375,
+          641.56640625
+        ],
+        [
+          151.967041015625,
+          641.56640625
+        ],
+        [
+          151.967041015625,
+          653.7496948242188
+        ],
+        [
+          89.349609375,
+          653.7496948242188
+        ]
+      ]
+    },
+    {
+      "title": "Commentator details",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          89.947265625,
+          208.44140625
+        ],
+        [
+          207.60862731933594,
+          206.89453125
+        ],
+        [
+          207.60862731933594,
+          220.58966064453125
+        ],
+        [
+          88.751953125,
+          220.58966064453125
+        ]
+      ]
+    },
+    {
+      "title": "Competing interests",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          89.6484375,
+          314.40234375
+        ],
+        [
+          201.12286376953125,
+          312.85546875
+        ],
+        [
+          201.12286376953125,
+          326.45965576171875
+        ],
+        [
+          88.453125,
+          326.45965576171875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          152
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          38
+        ],
+        [
+          "Line",
+          14
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3691"
+}

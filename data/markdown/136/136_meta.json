@@ -1,0 +1,103 @@
+{
+  "table_of_contents": [
+    {
+      "title": "S07: Health Promotion in the Physical Education Setting",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          55.29296875,
+          83.87109375
+        ],
+        [
+          330.3648986816406,
+          83.87109375
+        ],
+        [
+          330.3648986816406,
+          96.31390380859375
+        ],
+        [
+          54.12890625,
+          96.31390380859375
+        ]
+      ]
+    },
+    {
+      "title": "Efstathios Christodoulides1\n, Jana Vasickova2, 3",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          55.583984375,
+          107.3056640625
+        ],
+        [
+          252.28358459472656,
+          107.3056640625
+        ],
+        [
+          252.28358459472656,
+          118.83990478515625
+        ],
+        [
+          54.419921875,
+          118.83990478515625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          95
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\136"
+}

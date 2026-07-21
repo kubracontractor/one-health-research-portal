@@ -1,0 +1,60 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Dentistry in a Nutshell Review",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.880859375,
+          74.00390625
+        ],
+        [
+          209.822265625,
+          74.00390625
+        ],
+        [
+          209.822265625,
+          85.34075927734375
+        ],
+        [
+          71.880859375,
+          85.34075927734375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          115
+        ],
+        [
+          "Line",
+          34
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3568"
+}

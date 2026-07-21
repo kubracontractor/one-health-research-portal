@@ -1,0 +1,220 @@
+{% extends 'base.html' %}
+
+{% block title %}Search Results - University of Lancashire One Health Portal{% endblock %}
+
+{% block content %}
+
+<div class="results-layout">
+
+<!-- sidebar -->
+<div class="sidebar">
+    <div class="sidebar-heading">
+    <i class="ti ti-adjustments-horizontal"></i> Filters
+    </div>
+    <div class="sidebar-title">Category</div>
+    {% for cat, colour in categories.items() %}
+    <a href="{{ url_for('search',
+        q=query,
+        category=cat,
+        year=year_range) }}"
+    class="filter-item {% if category == cat %}selected{% endif %}">
+        <span class="filter-dot" style="background:{{ colour }}"></span>
+        {{ cat }}
+        <span class="filter-count">{{ cat_counts.get(cat, 0) }}</span>
+    </a>
+    {% endfor %}
+
+    <div style="border-top:1px solid #EFEFED;margin:12px 0"></div>
+
+    <div class="sidebar-title">Year</div>
+
+    <a href="{{ url_for('search',
+        q=query,
+        category=category,
+        year='2020-2026') }}"
+       class="filter-item {% if year_range == '2020-2026' %}selected{% endif %}">
+        2020 to 2026
+    </a>
+
+    <a href="{{ url_for('search',
+        q=query,
+        category=category,
+        year='2015-2019') }}"
+       class="filter-item {% if year_range == '2015-2019' %}selected{% endif %}">
+        2015 to 2019
+    </a>
+
+    <a href="{{ url_for('search',
+        q=query,
+        category=category,
+        year='before-2015') }}"
+       class="filter-item {% if year_range == 'before-2015' %}selected{% endif %}">
+        Before 2015
+    </a>
+</div>
+
+<!-- results main -->
+<div class="results-main">
+
+    <!-- back button and results count -->
+    <div class="results-header">
+        <div style="display:flex;align-items:center;gap:12px">
+            <span class="results-count">
+                {% if query %}
+                    {{ total_results }} results for "{{ query }}"
+                {% elif category %}
+                    {{ total_results }} papers in {{ category }}
+                {% else %}
+                    {{ total_results }} papers found
+                {% endif %}
+            </span>
+        </div>
+
+        <select class="sort-select" onchange="window.location=this.value">
+            <option value="{{ url_for('search') }}?q={{ query }}&category={{ category }}&year={{ year_range }}&page={{ page }}">Most relevant</option>
+            <option value="{{ url_for('search') }}?q={{ query }}&category={{ category }}&year={{ year_range }}&page={{ page }}&sort=newest">Newest first</option>
+        </select>
+    </div>
+
+    <!-- paper cards -->
+    {% if papers %}
+
+        {% for paper in papers %}
+        <div class="paper-card">
+
+            <a href="{{ url_for('paper', paper_id=paper['id']) }}" class="paper-card-title">
+                {{ paper['title'] }}
+            </a>
+
+            <div class="paper-card-meta">
+                
+
+                {% if paper['authors'] %}
+
+                    {% set authors = paper['authors'].split('; ') %}
+
+                    {% for author in authors[:3] %}
+                        {{ author }}{% if not loop.last %}; {% endif %}
+                    {% endfor %}
+
+                    {% if authors|length > 3 %}
+                        et al.
+                    {% endif %}
+
+                {% endif %}
+
+                {% if paper['year'] %}
+                    · {{ paper['year']|string|replace('.0','') }}
+                {% endif %}
+
+                {% if paper['publication'] %}
+                    · {{ paper['publication'][:40] }}
+                {% endif %}
+
+            </div>
+
+            {% if paper['abstract'] %}
+            <div class="paper-card-abstract">
+                {{ paper['abstract'] }}
+            </div>
+            {% endif %}
+
+            <div class="paper-card-footer">
+                {% if paper['one_health_category'] %}
+                    {% for cat in paper['one_health_category'].split(' | ') %}
+                        {% if cat.strip() %}
+                            {% for c, colour in categories.items() %}
+                                {% if c == cat.strip() %}
+                                <span class="tag" style="background:{{ colour }}20; color:{{ colour }}; border:1px solid {{ colour }}50;">
+                                    {{ cat.strip() }}
+                                </span>
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            </div>
+
+        </div>
+        {% endfor %}
+
+        <!-- pagination -->
+        {% if total_pages > 1 %}
+        <div class="pagination-wrap">
+
+            {% if page > 1 %}
+            <a href="{{ url_for('search',
+                q=query,
+                category=category,
+                year=year_range,
+                page=page-1) }}"
+               class="page-btn">
+                <i class="ti ti-arrow-left"></i> Previous
+            </a>
+            {% endif %}
+
+            {% for p in range(1, total_pages + 1) %}
+
+                {% if p == page %}
+                    <span class="page-btn active">{{ p }}</span>
+
+                {% elif p <= 3 or p >= total_pages - 2 or (p >= page - 2 and p <= page + 2) %}
+                    <a href="{{ url_for('search',
+                        q=query,
+                        category=category,
+                        year=year_range,
+                        page=p) }}"
+                       class="page-btn">
+                        {{ p }}
+                    </a>
+
+                {% elif p == 4 or p == total_pages - 3 %}
+                    <span class="page-btn disabled">...</span>
+                {% endif %}
+
+            {% endfor %}
+
+            {% if page < total_pages %}
+            <a href="{{ url_for('search',
+                q=query,
+                category=category,
+                year=year_range,
+                page=page+1) }}"
+               class="page-btn">
+                Next <i class="ti ti-arrow-right"></i>
+            </a>
+            {% endif %}
+
+        </div>
+        {% endif %}
+
+    {% else %}
+
+        <div style="text-align:center;padding:60px 24px;">
+            <div style="font-size:40px;color:#DDDDD8;margin-bottom:16px">
+                <i class="ti ti-search-off"></i>
+            </div>
+
+            <h3 style="font-size:16px;font-weight:500;margin-bottom:8px">
+                No results found
+            </h3>
+
+            <p style="font-size:13px;color:#888;">
+                Try a different search term or browse by category.
+            </p>
+
+            <a href="{{ url_for('index') }}"
+               class="btn-primary-green"
+               style="margin-top:16px;display:inline-flex;">
+                Back to homepage
+            </a>
+        </div>
+
+    {% endif %}
+
+</div>
+
+
+</div>
+
+{% endblock %}

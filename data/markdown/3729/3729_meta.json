@@ -1,0 +1,228 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Biomarkers of Motor Outcomes after Stroke",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.880859375,
+          73.5927734375
+        ],
+        [
+          404.3639221191406,
+          73.5927734375
+        ],
+        [
+          404.3639221191406,
+          90.08587646484375
+        ],
+        [
+          71.880859375,
+          90.08587646484375
+        ]
+      ]
+    },
+    {
+      "title": "Key Points",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          70.716796875,
+          497.8901062011719
+        ],
+        [
+          134.1479949951172,
+          497.0595703125
+        ],
+        [
+          134.1479949951172,
+          509.8901062011719
+        ],
+        [
+          70.716796875,
+          509.8901062011719
+        ]
+      ]
+    },
+    {
+      "title": "Synopsis",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.880859375,
+          626.5300903320312
+        ],
+        [
+          125.45999145507812,
+          626.5300903320312
+        ],
+        [
+          125.45999145507812,
+          638.5300903320312
+        ],
+        [
+          71.880859375,
+          638.5300903320312
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.0078125,
+          73.6201171875
+        ],
+        [
+          142.00799560546875,
+          72.359375
+        ],
+        [
+          142.00799560546875,
+          85.6201171875
+        ],
+        [
+          71.0078125,
+          85.6201171875
+        ]
+      ]
+    },
+    {
+      "title": "Nature of the Problem",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.880859375,
+          352.9101257324219
+        ],
+        [
+          197.3759765625,
+          351.9296875
+        ],
+        [
+          197.3759765625,
+          364.9101257324219
+        ],
+        [
+          70.716796875,
+          364.9101257324219
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          101
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          13
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          115
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          71
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3729"
+}

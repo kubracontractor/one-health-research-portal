@@ -1,0 +1,258 @@
+{
+  "table_of_contents": [
+    {
+      "title": "GAME THEORY \nRELAUNCHED",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          207.5390625,
+          61.33477783203125
+        ],
+        [
+          383.5099792480469,
+          61.33477783203125
+        ],
+        [
+          383.5099792480469,
+          117.551025390625
+        ],
+        [
+          206.6796875,
+          117.551025390625
+        ]
+      ]
+    },
+    {
+      "title": "Game Theory Relaunched",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          61.96760177612305,
+          83.48828125
+        ],
+        [
+          162.6798858642578,
+          83.48828125
+        ],
+        [
+          162.6798858642578,
+          93.23822021484375
+        ],
+        [
+          61.66015625,
+          93.23822021484375
+        ]
+      ]
+    },
+    {
+      "title": "Contributors",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          61.66015625,
+          122.4287109375
+        ],
+        [
+          110.15097045898438,
+          121.1826171875
+        ],
+        [
+          110.15097045898438,
+          131.36465454101562
+        ],
+        [
+          61.66015625,
+          131.36465454101562
+        ]
+      ]
+    },
+    {
+      "title": "Published by InTech",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          61.66015625,
+          204.6708984375
+        ],
+        [
+          140.865478515625,
+          203.4248046875
+        ],
+        [
+          140.865478515625,
+          213.44403076171875
+        ],
+        [
+          60.80078125,
+          213.44403076171875
+        ]
+      ]
+    },
+    {
+      "title": "Copyright \u00a9 2013 InTech",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          61.4453125,
+          233.642578125
+        ],
+        [
+          151.74832153320312,
+          232.396484375
+        ],
+        [
+          151.74832153320312,
+          242.5648193359375
+        ],
+        [
+          60.5859375,
+          242.5648193359375
+        ]
+      ]
+    },
+    {
+      "title": "Notice",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          61.875,
+          316.1962890625
+        ],
+        [
+          87.35629272460938,
+          314.9501953125
+        ],
+        [
+          87.35629272460938,
+          324.7942810058594
+        ],
+        [
+          61.015625,
+          324.7942810058594
+        ]
+      ]
+    },
+    {
+      "title": "INTECH\nopen science | open minds",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          216.24573378839588,
+          463.3184488836663
+        ],
+        [
+          350.6484641638225,
+          461.81903642773204
+        ],
+        [
+          350.6484641638225,
+          517.2972972972973
+        ],
+        [
+          216.24573378839588,
+          517.2972972972973
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          6
+        ],
+        [
+          "Line",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          76
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          5
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          9
+        ],
+        [
+          "Span",
+          6
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1344"
+}

@@ -1,0 +1,144 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Transition: inevitable, special, extraordinary, \nand uncertain",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          47.541015625,
+          45.28564453125
+        ],
+        [
+          349.0321044921875,
+          45.28564453125
+        ],
+        [
+          349.0321044921875,
+          81.6500244140625
+        ],
+        [
+          47.541015625,
+          81.6500244140625
+        ]
+      ]
+    },
+    {
+      "title": "Bernie Carter",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          47.7763671875,
+          119.419921875
+        ],
+        [
+          114.5040054321289,
+          118.078125
+        ],
+        [
+          114.5040054321289,
+          131.6600341796875
+        ],
+        [
+          47.7763671875,
+          131.6600341796875
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          48.2470703125,
+          233.05999755859375
+        ],
+        [
+          94.2891616821289,
+          231.79541015625
+        ],
+        [
+          94.2891616821289,
+          243.01998901367188
+        ],
+        [
+          47.3056640625,
+          243.01998901367188
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          80
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\131"
+}

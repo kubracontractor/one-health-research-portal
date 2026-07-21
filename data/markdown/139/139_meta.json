@@ -1,0 +1,289 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Fundamentals of chest auscultation.",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.880859375,
+          73.181640625
+        ],
+        [
+          282.9599914550781,
+          73.181640625
+        ],
+        [
+          282.9599914550781,
+          86.19317626953125
+        ],
+        [
+          70.716796875,
+          86.19317626953125
+        ]
+      ]
+    },
+    {
+      "title": "Introduction.",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.0,
+          121.47320556640625
+        ],
+        [
+          149.0,
+          120.4619140625
+        ],
+        [
+          147.9600067138672,
+          133.47320556640625
+        ],
+        [
+          71.0078125,
+          133.47320556640625
+        ]
+      ]
+    },
+    {
+      "title": "Respiratory Anatomy.",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          296.015625
+        ],
+        [
+          200.6400146484375,
+          294.37109375
+        ],
+        [
+          200.6400146484375,
+          308.313232421875
+        ],
+        [
+          71.298828125,
+          309.171875
+        ]
+      ]
+    },
+    {
+      "title": "Setting up the examination.",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          634.3531951904297
+        ],
+        [
+          236.75997924804688,
+          632.7333984375
+        ],
+        [
+          236.75997924804688,
+          646.3531951904297
+        ],
+        [
+          71.298828125,
+          646.7119140625
+        ]
+      ]
+    },
+    {
+      "title": "Equipment",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          657.8125
+        ],
+        [
+          139.1988067626953,
+          657.8125
+        ],
+        [
+          139.1988067626953,
+          670.1132049560547
+        ],
+        [
+          71.298828125,
+          670.1132049560547
+        ]
+      ]
+    },
+    {
+      "title": "Environment",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.298828125,
+          168.63323974609375
+        ],
+        [
+          150.00001525878906,
+          167.7421875
+        ],
+        [
+          150.00001525878906,
+          180.63323974609375
+        ],
+        [
+          71.298828125,
+          180.8984375
+        ]
+      ]
+    },
+    {
+      "title": "Patient",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.880859375,
+          380.708984375
+        ],
+        [
+          116.63999938964844,
+          379.064453125
+        ],
+        [
+          116.63999938964844,
+          393.1532287597656
+        ],
+        [
+          70.716796875,
+          393.1532287597656
+        ]
+      ]
+    },
+    {
+      "title": "The Procedure.",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.0078125,
+          530.55322265625
+        ],
+        [
+          163.6800079345703,
+          529.1279296875
+        ],
+        [
+          163.6800079345703,
+          542.55322265625
+        ],
+        [
+          71.0078125,
+          542.55322265625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          86
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          77
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\139"
+}

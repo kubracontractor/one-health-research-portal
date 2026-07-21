@@ -1,0 +1,205 @@
+{% extends 'base.html' %}
+
+{% block title %}One Health Collaboration Hub{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold">One Health Collaboration Hub</h1>
+
+        <p class="lead text-muted">
+            Register your One Health research interests and connect with other researchers across the University.
+        </p>
+        {% if error %}
+
+        <div class="alert alert-danger mt-3">
+
+            {{ error }}
+
+        </div>
+
+{% endif %}
+
+    </div>
+
+    <div class="row g-5">
+
+        <!-- Registration Form -->
+
+        <div class="col-lg-5">
+
+            <div class="collaboration-card">
+
+                <h3 class="mb-4">Register Your Interest</h3>
+
+                <form method="POST">
+
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            name="name"
+                            required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">University Email</label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            name="email"
+                            required>
+                    </div>
+
+                    <label class="form-label mb-2">
+                        Select your One Health interests
+                    </label>
+
+                    {% for cat, colour in categories.items() %}
+
+                    <div class="form-check mb-2">
+
+                        <input
+                            class="form-check-input"
+                            type="checkbox"
+                            name="categories"
+                            value="{{ cat }}"
+                            id="{{ loop.index }}">
+
+                        <label class="form-check-label" for="{{ loop.index }}">
+
+                            <span
+                                class="category-colour"
+                                style="background:{{ colour }}">
+                            </span>
+
+                            {{ cat }}
+
+                        </label>
+
+                    </div>
+
+                    {% endfor %}
+
+                    <button
+                        type="submit"
+                        class="btn btn-success mt-4 w-100">
+                        Register Interest
+                    </button>
+
+                    <div id="categoryError"
+                        class="text-danger mt-2"
+                        style="display:none;">
+                        Please select at least one One Health category.
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Current Collaborators -->
+
+        <div class="col-lg-7">
+
+            <div class="collaboration-card">
+
+                <h3 class="mb-4">
+
+                    Researchers Interested in Collaboration
+
+                </h3>
+
+            {% for cat, colour in categories.items() %}
+
+                {% set people = collaborators | selectattr("category", "equalto", cat) | list %}
+
+                <div class="category-section">
+
+                    <details>
+
+                        <summary>
+
+                            <span class="category-colour"
+                                style="background:{{ colour }}"></span>
+
+                            {{ cat }}
+
+                            ({{ people|length }})
+
+                        </summary>
+
+                        {% if people %}
+
+                            {% for person in people %}
+
+                                <div class="researcher-item">
+
+                                    <strong>{{ person.name }}</strong><br>
+
+                                    <a href="mailto:{{ person.email }}">
+                                        {{ person.email }}
+                                    </a>
+
+                                </div>
+
+                            {% endfor %}
+
+                        {% else %}
+
+                            <div class="text-muted mt-2">
+
+                                No researchers registered yet.
+
+                            </div>
+
+                        {% endif %}
+
+                    </details>
+
+                </div>
+
+                <hr>
+
+            {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script>
+
+const form = document.querySelector("form");
+
+if(form){
+
+    form.addEventListener("submit", function(e){
+
+        const checked = document.querySelectorAll(
+            'input[name="categories"]:checked'
+        );
+
+        if(checked.length === 0){
+
+            e.preventDefault();
+
+            document.getElementById("categoryError").style.display = "block";
+
+        }
+
+    });
+
+}
+
+</script>
+
+{% endblock %}

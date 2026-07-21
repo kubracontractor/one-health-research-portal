@@ -1,0 +1,320 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Author's declarative title: Multimorbidity is highly prevalent in adults with \nsevere mental illness",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.947265625,
+          73.08984375
+        ],
+        [
+          494.56982421875,
+          71.54296875
+        ],
+        [
+          494.56982421875,
+          99.02667236328125
+        ],
+        [
+          88.751953125,
+          99.02667236328125
+        ]
+      ]
+    },
+    {
+      "title": "Commentary",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.6484375,
+          192.97265625
+        ],
+        [
+          163.3846893310547,
+          191.42578125
+        ],
+        [
+          163.3846893310547,
+          204.8724365234375
+        ],
+        [
+          89.6484375,
+          204.8724365234375
+        ]
+      ]
+    },
+    {
+      "title": "Implications for practice and research",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.0,
+          206.12109375
+        ],
+        [
+          300.75152587890625,
+          204.57421875
+        ],
+        [
+          300.75152587890625,
+          218.15679931640625
+        ],
+        [
+          89.349609375,
+          218.15679931640625
+        ]
+      ]
+    },
+    {
+      "title": "Context",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.947265625,
+          339.92578125
+        ],
+        [
+          133.576171875,
+          338.37890625
+        ],
+        [
+          132.81060791015625,
+          351.9731750488281
+        ],
+        [
+          88.751953125,
+          351.9731750488281
+        ]
+      ]
+    },
+    {
+      "title": "Methods",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.6484375,
+          524.77734375
+        ],
+        [
+          137.43133544921875,
+          524.77734375
+        ],
+        [
+          137.43133544921875,
+          537.1455841064453
+        ],
+        [
+          89.6484375,
+          537.1455841064453
+        ]
+      ]
+    },
+    {
+      "title": "Findings",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          89.05078125,
+          113.30859375
+        ],
+        [
+          138.06179809570312,
+          111.76171875
+        ],
+        [
+          138.06179809570312,
+          125.62628173828125
+        ],
+        [
+          89.05078125,
+          125.62628173828125
+        ]
+      ]
+    },
+    {
+      "title": "Commentary",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          89.349609375,
+          272.63671875
+        ],
+        [
+          163.36167907714844,
+          271.08984375
+        ],
+        [
+          163.36167907714844,
+          284.8768615722656
+        ],
+        [
+          89.349609375,
+          284.8768615722656
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          89.6484375,
+          73.4765625
+        ],
+        [
+          151.95802307128906,
+          71.9296875
+        ],
+        [
+          151.95802307128906,
+          85.82476806640625
+        ],
+        [
+          89.6484375,
+          85.82476806640625
+        ]
+      ]
+    },
+    {
+      "title": "Commentator details",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          89.349609375,
+          331.8046875
+        ],
+        [
+          207.66065979003906,
+          330.2578125
+        ],
+        [
+          207.66065979003906,
+          343.94769287109375
+        ],
+        [
+          89.349609375,
+          343.94769287109375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          113
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          113
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          40
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1650"
+}

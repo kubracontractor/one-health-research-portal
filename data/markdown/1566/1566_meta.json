@@ -1,0 +1,237 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Research Letters",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          271.634765625,
+          35.19140625
+        ],
+        [
+          340.260009765625,
+          33.64453125
+        ],
+        [
+          340.260009765625,
+          44.48443603515625
+        ],
+        [
+          271.634765625,
+          44.48443603515625
+        ]
+      ]
+    },
+    {
+      "title": "Unused medicines in \nNigerian households: \nTypes and disposal \npractices",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          103.693359375,
+          568.1566619873047
+        ],
+        [
+          303.166015625,
+          568.08984375
+        ],
+        [
+          303.166015625,
+          670.1542663574219
+        ],
+        [
+          102.498046875,
+          670.1542663574219
+        ]
+      ]
+    },
+    {
+      "title": "Research Letters",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          271.7340087890625,
+          35.48443603515625
+        ],
+        [
+          340.260009765625,
+          34.41796875
+        ],
+        [
+          340.260009765625,
+          44.48443603515625
+        ],
+        [
+          271.7340087890625,
+          44.48443603515625
+        ]
+      ]
+    },
+    {
+      "title": "Asa Auta, Simeon Omale, David Shalkur, Abanishe \nHakeem Abiodun",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          318.251953125,
+          134.0084228515625
+        ],
+        [
+          560.8508911132812,
+          133.41796875
+        ],
+        [
+          560.8508911132812,
+          158.20843505859375
+        ],
+        [
+          317.056640625,
+          158.20843505859375
+        ]
+      ]
+    },
+    {
+      "title": "Address for correspondence:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          442.564453125,
+          185.943603515625
+        ],
+        [
+          558.1087646484375,
+          184.46484375
+        ],
+        [
+          558.1087646484375,
+          193.943603515625
+        ],
+        [
+          442.564453125,
+          194.51953125
+        ]
+      ]
+    },
+    {
+      "title": "REFERENCES",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          313.76953125,
+          236.3670654296875
+        ],
+        [
+          390.0250244140625,
+          236.3670654296875
+        ],
+        [
+          390.0250244140625,
+          248.8670654296875
+        ],
+        [
+          313.76953125,
+          248.8670654296875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          122
+        ],
+        [
+          "Line",
+          61
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          168
+        ],
+        [
+          "Line",
+          84
+        ],
+        [
+          "TableCell",
+          43
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Table",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1566"
+}

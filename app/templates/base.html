@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}University of Lancashire One Health{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+<body>
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid px-4 d-flex align-items-center justify-content-between">
+    <div class="d-flex align-items-center gap-3">
+        {% if request.endpoint in ['search', 'paper'] %}
+        <a href="javascript:history.back()" class="navbar-back-btn">
+            <i class="ti ti-arrow-left"></i>
+        </a>
+        {% endif %}
+        <a class="navbar-brand" href="{{ url_for('index') }}">
+            <img src="{{ url_for('static', filename='logo3.png') }}"
+                alt="University of Lancashire logo"
+                style="height: 40px; width: auto;">
+        </a>
+    </div>
+    <div class="d-flex flex-row gap-2">
+        {% if request.endpoint in ['index', 'search', 'paper'] %}
+        <span class="nav-btn active">Research</span>
+        {% else %}
+        <a href="{{ url_for('index') }}" class="nav-btn">Research</a>
+        {% endif %}
+        <a href="{{ url_for('activities') }}" class="nav-btn {% if request.endpoint == 'activities' %}active{% endif %}">
+            Activities
+        </a>
+        <a href="{{ url_for('resources') }}" class="nav-btn {% if request.endpoint == 'resources' %}active{% endif %}">
+            Further Resources
+        </a>
+        <a href="{{ url_for('about') }}" class="nav-btn {% if request.endpoint == 'about' %}active{% endif %}">
+            About
+        </a>
+    </div>
+    </div>
+    
+    </nav>
+
+    <!-- main content -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

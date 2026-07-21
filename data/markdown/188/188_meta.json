@@ -1,0 +1,159 @@
+{
+  "table_of_contents": [
+    {
+      "title": "MANAGING PTSD FOR HEALTH AND SOCIAL CARE PROFESSIONALS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          74.00390625
+        ],
+        [
+          367.5537414550781,
+          74.00390625
+        ],
+        [
+          367.5537414550781,
+          85.27996826171875
+        ],
+        [
+          71.0078125,
+          85.27996826171875
+        ]
+      ]
+    },
+    {
+      "title": "Dr Jan Smith",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.298828125,
+          96.699951171875
+        ],
+        [
+          128.08511352539062,
+          95.7939453125
+        ],
+        [
+          128.08511352539062,
+          107.739990234375
+        ],
+        [
+          70.134765625,
+          107.739990234375
+        ]
+      ]
+    },
+    {
+      "title": "Review",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          71.880859375,
+          156.219970703125
+        ],
+        [
+          104.36015319824219,
+          154.9970703125
+        ],
+        [
+          104.36015319824219,
+          167.260009765625
+        ],
+        [
+          71.880859375,
+          167.260009765625
+        ]
+      ]
+    },
+    {
+      "title": "Russell Hogarth",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.880859375,
+          74.23992919921875
+        ],
+        [
+          141.8520050048828,
+          73.181640625
+        ],
+        [
+          141.8520050048828,
+          85.27996826171875
+        ],
+        [
+          71.880859375,
+          85.27996826171875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          115
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "Text",
+          17
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          5
+        ],
+        [
+          "Line",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\188"
+}

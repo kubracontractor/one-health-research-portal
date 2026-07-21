@@ -1,0 +1,303 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Available online at www.sciencedirect.com",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          213.9294710327456,
+          41.23701605288007
+        ],
+        [
+          372.3123425692695,
+          40.7080078125
+        ],
+        [
+          372.3123425692695,
+          50.98394711992445
+        ],
+        [
+          213.9294710327456,
+          49.48441926345609
+        ]
+      ]
+    },
+    {
+      "title": "ScienceDirect",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          243.20403022670024,
+          58.54199218749999
+        ],
+        [
+          342.28715365239293,
+          58.54199218749999
+        ],
+        [
+          342.28715365239293,
+          72.72710103871576
+        ],
+        [
+          243.20403022670024,
+          72.72710103871576
+        ]
+      ]
+    },
+    {
+      "title": "Letter to the editor",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          247.072265625,
+          122.96128423040604
+        ],
+        [
+          340.0352644836272,
+          122.12402343749999
+        ],
+        [
+          340.0352644836272,
+          131.95845136921622
+        ],
+        [
+          247.072265625,
+          132.2041015625
+        ]
+      ]
+    },
+    {
+      "title": "Team sport, power, and combat athletes are at high genetic risk for coronavirus disease-2019 severity",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          66.05541561712846,
+          143.20491029272898
+        ],
+        [
+          520.9370277078085,
+          143.20491029272898
+        ],
+        [
+          520.9370277078085,
+          177.6940509915014
+        ],
+        [
+          65.478515625,
+          177.564453125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          308.767578125,
+          148.875
+        ],
+        [
+          407.130859375,
+          147.32421875
+        ],
+        [
+          407.130859375,
+          155.078125
+        ],
+        [
+          308.767578125,
+          156.62890625
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          309.05859375,
+          260.53125
+        ],
+        [
+          395.19921875,
+          260.53125
+        ],
+        [
+          395.19921875,
+          269.8359375
+        ],
+        [
+          309.05859375,
+          269.8359375
+        ]
+      ]
+    },
+    {
+      "title": "Supplementary materials",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          309.349609375,
+          303.177734375
+        ],
+        [
+          418.4017028808594,
+          303.177734375
+        ],
+        [
+          418.4017028808594,
+          321.4479064941406
+        ],
+        [
+          308.185546875,
+          321.4479064941406
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          311.38671875,
+          356.6796875
+        ],
+        [
+          356.78515625,
+          356.6796875
+        ],
+        [
+          356.78515625,
+          364.43359375
+        ],
+        [
+          311.38671875,
+          364.43359375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          110
+        ],
+        [
+          "Span",
+          70
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "Footnote",
+          8
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          379
+        ],
+        [
+          "Line",
+          119
+        ],
+        [
+          "TableCell",
+          93
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\1959"
+}

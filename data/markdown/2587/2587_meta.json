@@ -1,0 +1,213 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Symposium on Global Bioethics",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          107.25,
+          86.23828125
+        ],
+        [
+          307.5,
+          86.23828125
+        ],
+        [
+          307.5,
+          99.38671875
+        ],
+        [
+          107.25,
+          99.38671875
+        ]
+      ]
+    },
+    {
+      "title": "Access to Life-Saving Medicines and Intellectual Property Rights: An Ethical Assessment",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          106.5,
+          112.921875
+        ],
+        [
+          468.0,
+          112.921875
+        ],
+        [
+          468.0,
+          151.59375
+        ],
+        [
+          106.5,
+          151.59375
+        ]
+      ]
+    },
+    {
+      "title": "Two Types of Social Rules",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          89.25,
+          375.0
+        ],
+        [
+          214.5,
+          373.95703125
+        ],
+        [
+          214.5,
+          384.75
+        ],
+        [
+          89.25,
+          385.55859375
+        ]
+      ]
+    },
+    {
+      "title": "Are Intellectual Property Rights Natural Rights?",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          107.6220703125,
+          160.48828125
+        ],
+        [
+          332.6283874511719,
+          158.94140625
+        ],
+        [
+          332.6283874511719,
+          171.05810546875
+        ],
+        [
+          106.5322265625,
+          171.05810546875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          52
+        ],
+        [
+          "Span",
+          19
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          58
+        ],
+        [
+          "Span",
+          13
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          110
+        ],
+        [
+          "Line",
+          49
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\2587"
+}

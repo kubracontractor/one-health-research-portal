@@ -1,0 +1,235 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Setting the global research agenda from 2020 to 2022 in psychosocial aspects \nof women's health - outcomes from ISPOG world conference at The Hague",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.837890625,
+          159.07562255859375
+        ],
+        [
+          392.41436767578125,
+          157.4638671875
+        ],
+        [
+          392.41436767578125,
+          180.02960205078125
+        ],
+        [
+          53.837890625,
+          180.02960205078125
+        ]
+      ]
+    },
+    {
+      "title": "Collaborative management of endometriosis",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          54.2400016784668,
+          349.8740234375
+        ],
+        [
+          245.15176391601562,
+          348.2294921875
+        ],
+        [
+          245.15176391601562,
+          359.49957275390625
+        ],
+        [
+          54.12890625,
+          359.49957275390625
+        ]
+      ]
+    },
+    {
+      "title": "Male infertility emotional and psychological support",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.837890625,
+          229.8232421875
+        ],
+        [
+          277.80078125,
+          229.8232421875
+        ],
+        [
+          277.80078125,
+          239.78955078125
+        ],
+        [
+          53.837890625,
+          239.78955078125
+        ]
+      ]
+    },
+    {
+      "title": "Care provision following birth trauma",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.837890625,
+          540.6396484375
+        ],
+        [
+          214.912353515625,
+          540.6396484375
+        ],
+        [
+          214.912353515625,
+          550.7295837402344
+        ],
+        [
+          53.837890625,
+          550.7295837402344
+        ]
+      ]
+    },
+    {
+      "title": "Denial of pregnancy",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          53.837890625,
+          439.912109375
+        ],
+        [
+          140.90650939941406,
+          438.267578125
+        ],
+        [
+          140.90650939941406,
+          449.0895690917969
+        ],
+        [
+          52.673828125,
+          449.779296875
+        ]
+      ]
+    },
+    {
+      "title": "Cancer survivors who desire children",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          53.837890625,
+          671.3798828125
+        ],
+        [
+          215.5349884033203,
+          671.3798828125
+        ],
+        [
+          215.5349884033203,
+          682.2795867919922
+        ],
+        [
+          52.673828125,
+          682.2795867919922
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          114
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          128
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\3968"
+}

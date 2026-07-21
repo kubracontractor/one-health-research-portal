@@ -1,0 +1,310 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ paper['title'][:60] }} - University of Lancashire One Health Portal{% endblock %}
+
+{% block content %}
+
+<!-- sticky action bar -->
+<div class="sticky-bar">
+    <span class="sticky-title">{{ paper['title'] }}</span>
+    <div class="sticky-btns">
+        {% if paper['pdf_url'] %}
+        <a href="{{ paper['pdf_url'] }}" target="_blank" class="btn-primary-green" style="padding:5px 12px;font-size:11px">
+            <i class="ti ti-file-text"></i> View PDF
+        </a>
+        {% endif %}
+        {% if paper['clok_url'] %}
+        <a href="{{ paper['clok_url'] }}" target="_blank" class="btn-secondary-outline" style="padding:5px 12px;font-size:11px">
+            <i class="ti ti-building-library"></i> View on LOK
+        </a>
+        {% endif %}
+        {% if paper['doi'] and paper['doi'] != 'nan' %}
+        <a href="{{ doi_url }}" target="_blank" class="btn-secondary-outline">
+            <i class="ti ti-external-link"></i> Original paper
+        </a>
+        {% endif %}
+
+        {% if paper['doi'] and paper['doi'] != 'nan' %}
+        <button onclick="copyDOI('{{ paper['doi'] }}')" id="copy-doi-btn-top" class="btn-ghost" style="padding:5px 12px;font-size:11px">
+            <i class="ti ti-copy"></i> Copy DOI
+        </button>
+        {% endif %}
+    </div>
+</div>
+
+<!-- paper body -->
+<div class="paper-body">
+
+    <div class="back" style="margin-bottom:14px">
+        <a href="javascript:history.back()" style="font-size:12px;color:#888;text-decoration:none;display:flex;align-items:center;gap:4px">
+            <i class="ti ti-arrow-left" style="font-size:13px"></i> Back to search results
+        </a>
+    </div>
+
+    <!-- title -->
+    <p class="paper-title">{{ paper['title'] }}</p>
+
+    <!-- category and year tags -->
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px">
+        {% if paper['one_health_category'] %}
+            {% for cat in paper['one_health_category'].split(' | ') %}
+                {% if cat.strip() %}
+                {% for c, colour in categories.items() %}
+                    {% if c == cat.strip() %}
+                    <span class="tag" style="background:{{ colour }}20;color:{{ colour }};border:1px solid {{ colour }}50;font-size:11px;padding:3px 10px">{{ cat.strip() }}</span>
+                    {% endif %}
+                {% endfor %}
+                {% endif %}
+            {% endfor %}
+        {% endif %}
+        {% if year %}
+        <span class="tag tag-neutral" style="font-size:11px;padding:3px 10px">{{ year }}</span>
+        {% endif %}
+        {% if paper['publication'] and paper['publication'] != 'nan' %}
+        <span class="tag tag-neutral" style="font-size:11px;padding:3px 10px">{{ paper['publication'][:50] }}</span>
+        {% endif %}
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- authors -->
+    <div class="section-label">Authors</div>
+        <div class="authors-inline-list">
+
+        {% if paper['authors'] %}
+
+            {% set author_list = paper['authors'].split('; ') %}
+
+            {% for author_name in author_list %}
+
+                <span class="author-inline">
+
+                    {{ author_name }}
+
+                    {% if author_name in orcid_lookup %}
+                    <a href="{{ orcid_lookup[author_name] }}"
+                    target="_blank"
+                    class="orcid-link"
+                    title="View ORCID profile">
+                        <span class="orcid-circle">iD</span>
+                    </a>
+                    {% endif %}
+
+                </span>
+
+                {% if not loop.last %}
+                <span class="author-separator">&nbsp;|&nbsp;</span>
+                {% endif %}
+
+            {% endfor %}
+
+        {% endif %}
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- action buttons above abstract -->
+    <div class="section-label">Actions</div>
+    <div class="brow" style="margin-bottom:4px">
+        {% if paper['pdf_url'] %}
+        <a href="{{ paper['pdf_url'] }}" target="_blank" class="btn-primary-green">
+            <i class="ti ti-file-text"></i> View PDF
+        </a>
+        {% endif %}
+        {% if paper['clok_url'] %}
+        <a href="{{ paper['clok_url'] }}" target="_blank" class="btn-secondary-outline">
+            <i class="ti ti-building-library"></i> View on LOK
+        </a>
+        {% endif %}
+        {% if paper['doi'] and paper['doi'] != 'nan' %}
+        <a href="{{ doi_url }}" target="_blank" class="btn-secondary-outline">
+            <i class="ti ti-external-link"></i> View original paper
+        </a>
+        {% endif %}
+
+        {% if paper['doi'] and paper['doi'] != 'nan' %}
+        <button onclick="copyDOI('{{ paper['doi'] }}')" id="copy-doi-btn" class="btn-ghost">
+            <i class="ti ti-copy"></i> Copy DOI
+        </button>
+        {% endif %}
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- abstract -->
+    <div class="section-label">Abstract</div>
+    {% if paper['abstract'] %}
+    <div class="abstract-box">{{ paper['abstract'] }}</div>
+    {% else %}
+    <div class="abstract-missing">
+        <i class="ti ti-info-circle" style="font-size:14px;flex-shrink:0"></i>
+        Abstract not available — use the buttons above to view the full paper on LOK.
+    </div>
+    {% endif %}
+
+    <div class="divider"></div>
+
+    <!-- keywords -->
+    {% if paper['keywords'] and paper['keywords'] != 'nan' %}
+    <div class="section-label">Keywords</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px">
+        {% for kw in paper['keywords'].split(';') %}
+            {% if kw.strip() %}
+            <span class="tag tag-neutral" style="font-size:11px;padding:3px 10px">{{ kw.strip() }}</span>
+            {% endif %}
+        {% endfor %}
+    </div>
+    <div class="divider"></div>
+    {% endif %}
+
+        <!-- summary table -->
+
+        <button class="accordion-btn" onclick="toggleSummary()">
+            <span id="summary-icon">▸</span>
+            Summary Information
+        </button>
+
+        <div id="summary-content" style="display:none;">
+
+            <div class="summary-grid">
+
+            {% if paper['subjects'] and paper['subjects'] != 'nan' %}
+            <div class="summary-row">
+                <div class="summary-label">Subjects</div>
+                <div class="summary-content">
+                    {{ paper['subjects'] }}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if paper['one_health_category'] %}
+            <div class="summary-row">
+                <div class="summary-label">Categories</div>
+                <div class="summary-content">
+                    {{ paper['one_health_category'].replace(' | ',' • ') }}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if year and year != 'nan' %}
+            <div class="summary-row">
+                <div class="summary-label">Year</div>
+                <div class="summary-content">
+                    {{ year }}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if paper['authors'] %}
+            <div class="summary-row">
+                <div class="summary-label">Authors</div>
+
+                <div class="summary-content">
+
+                {% set author_list = paper['authors'].split('; ') %}
+
+                {% for author_name in author_list %}
+
+                    <span>
+
+                        {{ author_name }}
+
+                        {% if author_name in orcid_lookup %}
+                        <a href="{{ orcid_lookup[author_name] }}"
+                        target="_blank"
+                        class="summary-orcid-link">
+
+                            <span class="orcid-mini">iD</span>
+
+                        </a>
+                        {% endif %}
+
+                    </span>
+
+                    {% if not loop.last %}
+                        &nbsp;|&nbsp;
+                    {% endif %}
+
+                {% endfor %}
+
+            </div>
+            </div>
+            {% endif %}
+
+            {% if paper['author_emails'] and paper['author_emails'] != 'nan' %}
+            <div class="summary-row">
+                <div class="summary-label">Contact Email</div>
+
+                <div class="summary-content">
+                    {% for email in paper['author_emails'].split(', ') %}
+                        <div>{{ email }}</div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if paper['doi'] and paper['doi'] != 'nan' %}
+            <div class="summary-row">
+                <div class="summary-label">DOI</div>
+
+                <div class="summary-content">
+                    <a href="{{ doi_url }}"
+                    target="_blank"
+                    class="summary-link">
+
+                        {{ paper['doi'] }}
+
+                    </a>
+                </div>
+            </div>
+            {% endif %}
+
+            {% if paper['clok_url'] %}
+            <div class="summary-row">
+                <div class="summary-label">LOK Record</div>
+
+                <div class="summary-content">
+                    <a href="{{ paper['clok_url'] }}"
+                    target="_blank"
+                    class="summary-link">
+
+                        View Record
+
+                    </a>
+                </div>
+            </div>
+            {% endif %}
+
+        </div>
+
+</div>
+    <div class="divider"></div>
+
+    <!-- actions repeated at bottom -->
+    <div class="section-label">Actions</div>
+    <div class="brow">
+        {% if paper['pdf_url'] %}
+        <a href="{{ paper['pdf_url'] }}" target="_blank" class="btn-primary-green">
+            <i class="ti ti-file-text"></i> View PDF
+        </a>
+        {% endif %}
+        {% if paper['clok_url'] %}
+        <a href="{{ paper['clok_url'] }}" target="_blank" class="btn-secondary-outline">
+            <i class="ti ti-building-library"></i> View on LOK
+        </a>
+        {% endif %}
+        {% if paper['doi'] and paper['doi'] != 'nan' %}
+        <a href="{{ doi_url }}" target="_blank" class="btn-secondary-outline">
+            <i class="ti ti-external-link"></i> View original paper
+        </a>
+        {% endif %}
+        {% if paper['doi'] and paper['doi'] != 'nan' %}
+        <button onclick="copyDOI('{{ paper['doi'] }}')" class="btn-ghost">
+            <i class="ti ti-copy"></i> Copy DOI
+        </button>
+        {% endif %}
+    </div>
+
+</div>
+
+{% endblock %}
